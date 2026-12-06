@@ -1,0 +1,53 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261024163445
+Username: DESKTOP-JF530LS\_
+RunAs User: DESKTOP-JF530LS\_
+Configuration Name: 
+Machine: DESKTOP-JF530LS (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\s3dongle\AP\tools\capture-lab-traffic.ps1 -Seconds 660 -StartImmediately
+Process ID: 29868
+PSVersion: 5.1.26100.9711
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9711
+BuildVersion: 10.0.26100.9711
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\s3dongle\AP\evidence\lab-traffic-capture.log
+
+Logger Parameters:
+    Logger name:        PktMon
+    Logging mode:       Circular
+    Log file:           C:\s3dongle\AP\private\captures\lab-traffic-20261024-163445.etl
+    Max file size:      64 MB
+    Memory used:        384 MB
+
+Collected Data:
+    Packet counters, packet capture
+
+Capture Type:
+    All packets
+
+Monitored Components:
+     Id Driver       Name
+     -- ------       ----
+    407 usb80236.sys Remote NDIS based Internet Sharing Device #3
+
+Packet Filters:
+    None
+Flushing logs...
+Merging metadata...
+Log file: C:\s3dongle\AP\private\captures\lab-traffic-20261024-163445.etl (No events lost)
+Processing...
+
+Packets total:       36713
+Packet drop count:   275
+Packets formatted:   36713
+Formatted file:      C:\s3dongle\AP\private\captures\lab-traffic-20261024-163445.pcapng
+**********************
+Windows PowerShell transcript end
+End time: 20261024164554
+**********************

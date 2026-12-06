@@ -1,0 +1,5 @@
+# Short distance-comparison traffic suite
+
+Connection Lab 1.2.1, traffic-v2-short, commit 8597f000cd0e56a3ff6f49e41662d342f661eaa0. Same eight patterns in fixed order, now 25 seconds per stage with three-second settling gaps. Normal total about four minutes including initial countdown and upload endpoint checks; slower service checks can extend setup. Requests still cancel at boundaries, and the suite still has a 500 MB total requested-payload cap. Board distance selector supports 30/60 cm or not recorded; exported suite JSON records distance_cm, and saved filenames include the distance. Different suite identifier prevents silently comparing old 60-second windows with new 25-second ones.
+
+Actual-controller tests passed for all eight 25-second windows, exact gap rules, normal elapsed time under four minutes with responsive upload checks, distance serialization, partial/failed stages, stop/cancellation and aggregate cap. Manual standalone test durations remain unchanged. No firmware change accompanies this page edit. Lab remains 96/24 frames, 3 Mbps upload / 2 Mbps download, 80 MHz. Passive diagnostics continue separately.

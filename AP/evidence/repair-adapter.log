@@ -1,0 +1,50 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261024001618
+Username: DESKTOP-JF530LS\_
+RunAs User: DESKTOP-JF530LS\_
+Configuration Name: 
+Machine: DESKTOP-JF530LS (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\s3dongle\AP\tools\repair-new-adapter.ps1
+Process ID: 13584
+PSVersion: 5.1.26100.9711
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9711
+BuildVersion: 10.0.26100.9711
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\s3dongle\AP\tools\..\evidence\repair-adapter.log
+Sharing disabled for the S3 connection.
+PS>TerminatingError(): "An event was unable to invoke any of the subscribers (Exception from HRESULT: 0x80040201)"
+
+
+PSMessageDetails      :
+Exception             : System.Runtime.InteropServices.COMException (0x80040201): An event was unable to invoke
+                        any of the subscribers (Exception from HRESULT: 0x80040201)
+                           at System.Management.Automation.ComInterop.ComRuntimeHelpers.CheckThrowException(Int32
+                        hresult, ExcepInfo& excepInfo, ComMethodDesc method, Object[] args, UInt32 argErr)
+                           at CallSite.Target(Closure , CallSite , ComObject , Int32 )
+                           at System.Dynamic.UpdateDelegates.UpdateAndExecute2[T0,T1,TRet](CallSite site, T0 arg0,
+                        T1 arg1)
+                           at System.Management.Automation.Interpreter.DynamicInstruction`3.Run(InterpretedFrame
+                        frame)
+                           at System.Management.Automation.Interpreter.EnterTryCatchFinallyInstruction.Run(Interpre
+                        tedFrame frame)
+TargetObject          :
+CategoryInfo          : OperationStopped: (:) [], COMException
+FullyQualifiedErrorId : System.Runtime.InteropServices.COMException
+ErrorDetails          :
+InvocationInfo        : System.Management.Automation.InvocationInfo
+ScriptStackTrace      : at <ScriptBlock>, C:\s3dongle\AP\tools\enable-sharing.ps1: line 37
+                        at <ScriptBlock>, C:\s3dongle\AP\tools\repair-new-adapter.ps1: line 16
+PipelineIterationInfo : {}
+
+
+
+**********************
+Windows PowerShell transcript end
+End time: 20261024001627
+**********************

@@ -1,0 +1,43 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261024001522
+Username: DESKTOP-JF530LS\_
+RunAs User: DESKTOP-JF530LS\_
+Configuration Name: 
+Machine: DESKTOP-JF530LS (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\s3dongle\AP\tools\recover-sharing.ps1
+Process ID: 26856
+PSVersion: 5.1.26100.9711
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9711
+BuildVersion: 10.0.26100.9711
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\s3dongle\AP\tools\..\evidence\recovery.log
+
+
+Name    : Ethernet
+Sharing : True
+Role    : 0
+
+
+
+
+
+Name    : Ethernet 3
+Sharing : False
+Role    :
+
+
+
+Sharing disabled for the S3 connection.
+WARNING: Waiting for service 'Internet Connection Sharing (ICS) (SharedAccess)' to stop...
+WARNING: Waiting for service 'Internet Connection Sharing (ICS) (SharedAccess)' to stop...
+PS>TerminatingError(): "An event was unable to invoke any of the subscribers (Exception from HRESULT: 0x80040201)"
+**********************
+Windows PowerShell transcript end
+End time: 20261024001534
+**********************

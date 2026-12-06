@@ -1,0 +1,699 @@
+{
+  "run": "mvmk8f9f",
+  "suite_version": "traffic-v1",
+  "reason": "Suite complete",
+  "completed_stages": 8,
+  "clock_note": "Firmware windows shift phone timestamps -1.5 seconds, based on prior ~1-2 second clock offset; stage drop sensitivity uses -3 to 0 seconds. Post-suite tail excluded.",
+  "whole_suite_firmware": {
+    "requested_start_utc": "2026-10-24T15:35:07.351000+00:00",
+    "last_sample_utc": "2026-10-24T15:44:04.354283+00:00",
+    "main_samples": 538,
+    "deltas": {
+      "up_bytes": 67894287,
+      "down_bytes": 122564858,
+      "wifi_rx": 87539,
+      "wifi_tx": 110390,
+      "drop_up": 1482,
+      "drop_down": 0,
+      "drop_usb": 0,
+      "wifi_err": 1402
+    },
+    "flow_deltas": {
+      "retry_n": 1393,
+      "recovered": 67,
+      "tx_drop": 11,
+      "tx_timeout": 11,
+      "tx_cancel": 0,
+      "rx_hold_n": 77331,
+      "rx_resume": 77331,
+      "rx_cancel": 0,
+      "usb_session": 0
+    },
+    "peak_temperature_c": 60.9,
+    "minimum_sampled_heap_b": 88908.0,
+    "minimum_20ms_heap_b": 78900.0,
+    "minimum_largest_block_b": 47104.0,
+    "allocator_failures": 0,
+    "maximum_sampled_usb_pending_ms": 4.0,
+    "maximum_reported_queue_up": 64.0,
+    "maximum_reported_queue_down": 15.0,
+    "station_joins": 0,
+    "station_leaves": 0,
+    "cpu_mhz_values": [
+      80
+    ],
+    "notes": "wifi_err/retry_n count failed API attempts; recovered counts frames eventually accepted; tx_drop counts actual Wi-Fi TX discarded frames. drop_down excludes tx_drop. Queue and memory peaks use firmware sampling, not continuous tracing. Byte counts are bridge payload counters, not app goodput."
+  },
+  "stages": [
+    {
+      "stage_index": 1,
+      "stage_name": "Browsing",
+      "mode": "browse",
+      "started_utc": "2026-10-24T15:35:08.851Z",
+      "ended_utc": "2026-10-24T15:36:08.863Z",
+      "duration_s": 60.011,
+      "reason": "Time limit reached",
+      "request_errors": 0,
+      "pages": 15,
+      "down_mbps": 1.2521683024778791,
+      "up_browser_mbps": 0.0,
+      "up_confirmed_mbps": 0.0,
+      "hidden_samples": 0,
+      "pauses": {
+        "up": {
+          "count": 0,
+          "approximate_total_s": 0,
+          "median_s": 0,
+          "max_s": 0
+        },
+        "down": {
+          "count": 0,
+          "approximate_total_s": 0,
+          "median_s": 0,
+          "max_s": 0
+        }
+      },
+      "requests": {
+        "up": {},
+        "down": {
+          "complete": 120,
+          "cancelled": 4
+        }
+      },
+      "firmware": {
+        "requested_start_utc": "2026-10-24T15:35:07.351000+00:00",
+        "last_sample_utc": "2026-10-24T15:36:06.388976+00:00",
+        "main_samples": 60,
+        "deltas": {
+          "up_bytes": 260533,
+          "down_bytes": 8989805,
+          "wifi_rx": 3624,
+          "wifi_tx": 6299,
+          "drop_up": 0,
+          "drop_down": 0,
+          "drop_usb": 0,
+          "wifi_err": 587
+        },
+        "flow_deltas": {
+          "retry_n": 581,
+          "recovered": 19,
+          "tx_drop": 6,
+          "tx_timeout": 6,
+          "tx_cancel": 0,
+          "rx_hold_n": 5429,
+          "rx_resume": 5428,
+          "rx_cancel": 0,
+          "usb_session": 0
+        },
+        "peak_temperature_c": 56.9,
+        "minimum_sampled_heap_b": 130608.0,
+        "minimum_20ms_heap_b": 78900.0,
+        "minimum_largest_block_b": 86016.0,
+        "allocator_failures": 0,
+        "maximum_sampled_usb_pending_ms": 0.0,
+        "maximum_reported_queue_up": 6.0,
+        "maximum_reported_queue_down": 15.0,
+        "station_joins": 0,
+        "station_leaves": 0,
+        "cpu_mhz_values": [
+          80
+        ],
+        "notes": "wifi_err/retry_n count failed API attempts; recovered counts frames eventually accepted; tx_drop counts actual Wi-Fi TX discarded frames. drop_down excludes tx_drop. Queue and memory peaks use firmware sampling, not continuous tracing. Byte counts are bridge payload counters, not app goodput."
+      },
+      "drop_up_clock_sensitivity_range": [
+        0,
+        0
+      ]
+    },
+    {
+      "stage_index": 2,
+      "stage_name": "Download \u00b7 1 request",
+      "mode": "download",
+      "started_utc": "2026-10-24T15:36:14.102Z",
+      "ended_utc": "2026-10-24T15:37:14.136Z",
+      "duration_s": 60.035,
+      "reason": "Time limit reached",
+      "request_errors": 0,
+      "pages": 0,
+      "down_mbps": 2.7819911718164407,
+      "up_browser_mbps": 0.0,
+      "up_confirmed_mbps": 0.0,
+      "hidden_samples": 0,
+      "pauses": {
+        "up": {
+          "count": 0,
+          "approximate_total_s": 0,
+          "median_s": 0,
+          "max_s": 0
+        },
+        "down": {
+          "count": 0,
+          "approximate_total_s": 0,
+          "median_s": 0,
+          "max_s": 0
+        }
+      },
+      "requests": {
+        "up": {},
+        "down": {
+          "complete": 10,
+          "cancelled": 1
+        }
+      },
+      "firmware": {
+        "requested_start_utc": "2026-10-24T15:36:12.602000+00:00",
+        "last_sample_utc": "2026-10-24T15:37:12.384619+00:00",
+        "main_samples": 60,
+        "deltas": {
+          "up_bytes": 491532,
+          "down_bytes": 20726104,
+          "wifi_rx": 7212,
+          "wifi_tx": 14250,
+          "drop_up": 0,
+          "drop_down": 0,
+          "drop_usb": 0,
+          "wifi_err": 270
+        },
+        "flow_deltas": {
+          "retry_n": 269,
+          "recovered": 9,
+          "tx_drop": 3,
+          "tx_timeout": 3,
+          "tx_cancel": 0,
+          "rx_hold_n": 13676,
+          "rx_resume": 13676,
+          "rx_cancel": 0,
+          "usb_session": 0
+        },
+        "peak_temperature_c": 59.9,
+        "minimum_sampled_heap_b": 105588.0,
+        "minimum_20ms_heap_b": 105588.0,
+        "minimum_largest_block_b": 63488.0,
+        "allocator_failures": 0,
+        "maximum_sampled_usb_pending_ms": 0.0,
+        "maximum_reported_queue_up": 5.0,
+        "maximum_reported_queue_down": 15.0,
+        "station_joins": 0,
+        "station_leaves": 0,
+        "cpu_mhz_values": [
+          80
+        ],
+        "notes": "wifi_err/retry_n count failed API attempts; recovered counts frames eventually accepted; tx_drop counts actual Wi-Fi TX discarded frames. drop_down excludes tx_drop. Queue and memory peaks use firmware sampling, not continuous tracing. Byte counts are bridge payload counters, not app goodput."
+      },
+      "drop_up_clock_sensitivity_range": [
+        0,
+        0
+      ]
+    },
+    {
+      "stage_index": 3,
+      "stage_name": "Upload \u00b7 1 request",
+      "mode": "upload",
+      "started_utc": "2026-10-24T15:37:19.938Z",
+      "ended_utc": "2026-10-24T15:38:19.954Z",
+      "duration_s": 60.016,
+      "reason": "Time limit reached",
+      "request_errors": 0,
+      "pages": 0,
+      "down_mbps": 0.0,
+      "up_browser_mbps": 2.7532540655825115,
+      "up_confirmed_mbps": 2.6659557451346307,
+      "hidden_samples": 0,
+      "pauses": {
+        "up": {
+          "count": 1,
+          "approximate_total_s": 2.8,
+          "median_s": 2.8,
+          "max_s": 2.8
+        },
+        "down": {
+          "count": 0,
+          "approximate_total_s": 0,
+          "median_s": 0,
+          "max_s": 0
+        }
+      },
+      "requests": {
+        "up": {
+          "complete": 20,
+          "cancelled": 1
+        },
+        "down": {}
+      },
+      "firmware": {
+        "requested_start_utc": "2026-10-24T15:37:18.438000+00:00",
+        "last_sample_utc": "2026-10-24T15:38:18.379924+00:00",
+        "main_samples": 60,
+        "deltas": {
+          "up_bytes": 20057324,
+          "down_bytes": 740157,
+          "wifi_rx": 14261,
+          "wifi_tx": 7685,
+          "drop_up": 284,
+          "drop_down": 0,
+          "drop_usb": 0,
+          "wifi_err": 0
+        },
+        "flow_deltas": {
+          "retry_n": 0,
+          "recovered": 0,
+          "tx_drop": 0,
+          "tx_timeout": 0,
+          "tx_cancel": 0,
+          "rx_hold_n": 106,
+          "rx_resume": 107,
+          "rx_cancel": 0,
+          "usb_session": 0
+        },
+        "peak_temperature_c": 58.9,
+        "minimum_sampled_heap_b": 130928.0,
+        "minimum_20ms_heap_b": 125604.0,
+        "minimum_largest_block_b": 86016.0,
+        "allocator_failures": 0,
+        "maximum_sampled_usb_pending_ms": 3.0,
+        "maximum_reported_queue_up": 64.0,
+        "maximum_reported_queue_down": 15.0,
+        "station_joins": 0,
+        "station_leaves": 0,
+        "cpu_mhz_values": [
+          80
+        ],
+        "notes": "wifi_err/retry_n count failed API attempts; recovered counts frames eventually accepted; tx_drop counts actual Wi-Fi TX discarded frames. drop_down excludes tx_drop. Queue and memory peaks use firmware sampling, not continuous tracing. Byte counts are bridge payload counters, not app goodput."
+      },
+      "drop_up_clock_sensitivity_range": [
+        284,
+        284
+      ]
+    },
+    {
+      "stage_index": 4,
+      "stage_name": "Both ways \u00b7 1 each",
+      "mode": "duplex",
+      "started_utc": "2026-10-24T15:38:25.447Z",
+      "ended_utc": "2026-10-24T15:39:25.467Z",
+      "duration_s": 60.02,
+      "reason": "Time limit reached",
+      "request_errors": 0,
+      "pages": 0,
+      "down_mbps": 2.712377074308564,
+      "up_browser_mbps": 0.48279160279906697,
+      "up_confirmed_mbps": 0.39986671109630123,
+      "hidden_samples": 0,
+      "pauses": {
+        "up": {
+          "count": 9,
+          "approximate_total_s": 58.5,
+          "median_s": 6.1,
+          "max_s": 11.6
+        },
+        "down": {
+          "count": 0,
+          "approximate_total_s": 0,
+          "median_s": 0,
+          "max_s": 0
+        }
+      },
+      "requests": {
+        "up": {
+          "complete": 3,
+          "cancelled": 1
+        },
+        "down": {
+          "complete": 10,
+          "cancelled": 1
+        }
+      },
+      "firmware": {
+        "requested_start_utc": "2026-10-24T15:38:23.947000+00:00",
+        "last_sample_utc": "2026-10-24T15:39:23.374543+00:00",
+        "main_samples": 60,
+        "deltas": {
+          "up_bytes": 3593586,
+          "down_bytes": 20130162,
+          "wifi_rx": 8773,
+          "wifi_tx": 15245,
+          "drop_up": 66,
+          "drop_down": 0,
+          "drop_usb": 0,
+          "wifi_err": 256
+        },
+        "flow_deltas": {
+          "retry_n": 255,
+          "recovered": 15,
+          "tx_drop": 1,
+          "tx_timeout": 1,
+          "tx_cancel": 0,
+          "rx_hold_n": 12675,
+          "rx_resume": 12674,
+          "rx_cancel": 0,
+          "usb_session": 0
+        },
+        "peak_temperature_c": 60.9,
+        "minimum_sampled_heap_b": 88908.0,
+        "minimum_20ms_heap_b": 80568.0,
+        "minimum_largest_block_b": 47104.0,
+        "allocator_failures": 0,
+        "maximum_sampled_usb_pending_ms": 3.0,
+        "maximum_reported_queue_up": 64.0,
+        "maximum_reported_queue_down": 15.0,
+        "station_joins": 0,
+        "station_leaves": 0,
+        "cpu_mhz_values": [
+          80
+        ],
+        "notes": "wifi_err/retry_n count failed API attempts; recovered counts frames eventually accepted; tx_drop counts actual Wi-Fi TX discarded frames. drop_down excludes tx_drop. Queue and memory peaks use firmware sampling, not continuous tracing. Byte counts are bridge payload counters, not app goodput."
+      },
+      "drop_up_clock_sensitivity_range": [
+        66,
+        66
+      ]
+    },
+    {
+      "stage_index": 5,
+      "stage_name": "Download \u00b7 4 requests",
+      "mode": "download",
+      "started_utc": "2026-10-24T15:39:30.646Z",
+      "ended_utc": "2026-10-24T15:40:30.653Z",
+      "duration_s": 60.006,
+      "reason": "Time limit reached",
+      "request_errors": 0,
+      "pages": 0,
+      "down_mbps": 2.8363992934039928,
+      "up_browser_mbps": 0.0,
+      "up_confirmed_mbps": 0.0,
+      "hidden_samples": 0,
+      "pauses": {
+        "up": {
+          "count": 0,
+          "approximate_total_s": 0,
+          "median_s": 0,
+          "max_s": 0
+        },
+        "down": {
+          "count": 0,
+          "approximate_total_s": 0,
+          "median_s": 0,
+          "max_s": 0
+        }
+      },
+      "requests": {
+        "up": {},
+        "down": {
+          "complete": 9,
+          "cancelled": 4
+        }
+      },
+      "firmware": {
+        "requested_start_utc": "2026-10-24T15:39:29.146000+00:00",
+        "last_sample_utc": "2026-10-24T15:40:28.370290+00:00",
+        "main_samples": 60,
+        "deltas": {
+          "up_bytes": 948649,
+          "down_bytes": 22166883,
+          "wifi_rx": 7575,
+          "wifi_tx": 15647,
+          "drop_up": 0,
+          "drop_down": 0,
+          "drop_usb": 0,
+          "wifi_err": 65
+        },
+        "flow_deltas": {
+          "retry_n": 65,
+          "recovered": 7,
+          "tx_drop": 0,
+          "tx_timeout": 0,
+          "tx_cancel": 0,
+          "rx_hold_n": 14772,
+          "rx_resume": 14773,
+          "rx_cancel": 0,
+          "usb_session": 0
+        },
+        "peak_temperature_c": 60.9,
+        "minimum_sampled_heap_b": 118480.0,
+        "minimum_20ms_heap_b": 87240.0,
+        "minimum_largest_block_b": 73728.0,
+        "allocator_failures": 0,
+        "maximum_sampled_usb_pending_ms": 1.0,
+        "maximum_reported_queue_up": 55.0,
+        "maximum_reported_queue_down": 15.0,
+        "station_joins": 0,
+        "station_leaves": 0,
+        "cpu_mhz_values": [
+          80
+        ],
+        "notes": "wifi_err/retry_n count failed API attempts; recovered counts frames eventually accepted; tx_drop counts actual Wi-Fi TX discarded frames. drop_down excludes tx_drop. Queue and memory peaks use firmware sampling, not continuous tracing. Byte counts are bridge payload counters, not app goodput."
+      },
+      "drop_up_clock_sensitivity_range": [
+        0,
+        0
+      ]
+    },
+    {
+      "stage_index": 6,
+      "stage_name": "Upload \u00b7 4 requests",
+      "mode": "upload",
+      "started_utc": "2026-10-24T15:40:44.039Z",
+      "ended_utc": "2026-10-24T15:41:44.060Z",
+      "duration_s": 60.02,
+      "reason": "Time limit reached",
+      "request_errors": 0,
+      "pages": 0,
+      "down_mbps": 0.0,
+      "up_browser_mbps": 2.9323558813728754,
+      "up_confirmed_mbps": 2.3992002665778074,
+      "hidden_samples": 0,
+      "pauses": {
+        "up": {
+          "count": 4,
+          "approximate_total_s": 11.1,
+          "median_s": 2.8,
+          "max_s": 3.3
+        },
+        "down": {
+          "count": 0,
+          "approximate_total_s": 0,
+          "median_s": 0,
+          "max_s": 0
+        }
+      },
+      "requests": {
+        "up": {
+          "complete": 18,
+          "cancelled": 4
+        },
+        "down": {}
+      },
+      "firmware": {
+        "requested_start_utc": "2026-10-24T15:40:42.539000+00:00",
+        "last_sample_utc": "2026-10-24T15:41:42.366197+00:00",
+        "main_samples": 60,
+        "deltas": {
+          "up_bytes": 21282901,
+          "down_bytes": 1843644,
+          "wifi_rx": 15725,
+          "wifi_tx": 9758,
+          "drop_up": 585,
+          "drop_down": 0,
+          "drop_usb": 0,
+          "wifi_err": 0
+        },
+        "flow_deltas": {
+          "retry_n": 0,
+          "recovered": 0,
+          "tx_drop": 0,
+          "tx_timeout": 0,
+          "tx_cancel": 0,
+          "rx_hold_n": 782,
+          "rx_resume": 782,
+          "rx_cancel": 0,
+          "usb_session": 0
+        },
+        "peak_temperature_c": 60.9,
+        "minimum_sampled_heap_b": 130608.0,
+        "minimum_20ms_heap_b": 110592.0,
+        "minimum_largest_block_b": 86016.0,
+        "allocator_failures": 0,
+        "maximum_sampled_usb_pending_ms": 4.0,
+        "maximum_reported_queue_up": 64.0,
+        "maximum_reported_queue_down": 15.0,
+        "station_joins": 0,
+        "station_leaves": 0,
+        "cpu_mhz_values": [
+          80
+        ],
+        "notes": "wifi_err/retry_n count failed API attempts; recovered counts frames eventually accepted; tx_drop counts actual Wi-Fi TX discarded frames. drop_down excludes tx_drop. Queue and memory peaks use firmware sampling, not continuous tracing. Byte counts are bridge payload counters, not app goodput."
+      },
+      "drop_up_clock_sensitivity_range": [
+        584,
+        586
+      ]
+    },
+    {
+      "stage_index": 7,
+      "stage_name": "Both ways \u00b7 4 each",
+      "mode": "duplex",
+      "started_utc": "2026-10-24T15:41:49.366Z",
+      "ended_utc": "2026-10-24T15:42:49.375Z",
+      "duration_s": 60.008,
+      "reason": "Time limit reached",
+      "request_errors": 5,
+      "pages": 0,
+      "down_mbps": 2.83716517797627,
+      "up_browser_mbps": 0.2991985068657512,
+      "up_confirmed_mbps": 0.13331555792560992,
+      "hidden_samples": 0,
+      "pauses": {
+        "up": {
+          "count": 4,
+          "approximate_total_s": 59.8,
+          "median_s": 6.7,
+          "max_s": 40.5
+        },
+        "down": {
+          "count": 0,
+          "approximate_total_s": 0,
+          "median_s": 0,
+          "max_s": 0
+        }
+      },
+      "requests": {
+        "up": {
+          "Network or CORS error": 2,
+          "complete": 1,
+          "45-second request timeout": 3,
+          "cancelled": 4
+        },
+        "down": {
+          "complete": 10,
+          "cancelled": 4
+        }
+      },
+      "firmware": {
+        "requested_start_utc": "2026-10-24T15:41:47.866000+00:00",
+        "last_sample_utc": "2026-10-24T15:42:47.362237+00:00",
+        "main_samples": 60,
+        "deltas": {
+          "up_bytes": 2016554,
+          "down_bytes": 21110269,
+          "wifi_rx": 8372,
+          "wifi_tx": 15655,
+          "drop_up": 265,
+          "drop_down": 0,
+          "drop_usb": 0,
+          "wifi_err": 12
+        },
+        "flow_deltas": {
+          "retry_n": 12,
+          "recovered": 3,
+          "tx_drop": 0,
+          "tx_timeout": 0,
+          "tx_cancel": 0,
+          "rx_hold_n": 13475,
+          "rx_resume": 13475,
+          "rx_cancel": 0,
+          "usb_session": 0
+        },
+        "peak_temperature_c": 60.9,
+        "minimum_sampled_heap_b": 116108.0,
+        "minimum_20ms_heap_b": 82100.0,
+        "minimum_largest_block_b": 69632.0,
+        "allocator_failures": 0,
+        "maximum_sampled_usb_pending_ms": 4.0,
+        "maximum_reported_queue_up": 63.0,
+        "maximum_reported_queue_down": 15.0,
+        "station_joins": 0,
+        "station_leaves": 0,
+        "cpu_mhz_values": [
+          80
+        ],
+        "notes": "wifi_err/retry_n count failed API attempts; recovered counts frames eventually accepted; tx_drop counts actual Wi-Fi TX discarded frames. drop_down excludes tx_drop. Queue and memory peaks use firmware sampling, not continuous tracing. Byte counts are bridge payload counters, not app goodput."
+      },
+      "drop_up_clock_sensitivity_range": [
+        265,
+        265
+      ]
+    },
+    {
+      "stage_index": 8,
+      "stage_name": "Browsing during upload",
+      "mode": "browse-upload",
+      "started_utc": "2026-10-24T15:43:05.975Z",
+      "ended_utc": "2026-10-24T15:44:05.984Z",
+      "duration_s": 60.008,
+      "reason": "Time limit reached",
+      "request_errors": 0,
+      "pages": 15,
+      "down_mbps": 1.2435961871750434,
+      "up_browser_mbps": 1.9493592854286095,
+      "up_confirmed_mbps": 1.8664178109585388,
+      "hidden_samples": 0,
+      "pauses": {
+        "up": {
+          "count": 14,
+          "approximate_total_s": 39.1,
+          "median_s": 2.8,
+          "max_s": 3.0
+        },
+        "down": {
+          "count": 0,
+          "approximate_total_s": 0,
+          "median_s": 0,
+          "max_s": 0
+        }
+      },
+      "requests": {
+        "up": {
+          "complete": 14,
+          "cancelled": 1
+        },
+        "down": {
+          "complete": 120
+        }
+      },
+      "firmware": {
+        "requested_start_utc": "2026-10-24T15:43:04.475000+00:00",
+        "last_sample_utc": "2026-10-24T15:44:04.354283+00:00",
+        "main_samples": 60,
+        "deltas": {
+          "up_bytes": 14866299,
+          "down_bytes": 9895027,
+          "wifi_rx": 13666,
+          "wifi_tx": 12456,
+          "drop_up": 274,
+          "drop_down": 0,
+          "drop_usb": 0,
+          "wifi_err": 27
+        },
+        "flow_deltas": {
+          "retry_n": 27,
+          "recovered": 5,
+          "tx_drop": 0,
+          "tx_timeout": 0,
+          "tx_cancel": 0,
+          "rx_hold_n": 5457,
+          "rx_resume": 5458,
+          "rx_cancel": 0,
+          "usb_session": 0
+        },
+        "peak_temperature_c": 60.9,
+        "minimum_sampled_heap_b": 122056.0,
+        "minimum_20ms_heap_b": 102040.0,
+        "minimum_largest_block_b": 77824.0,
+        "allocator_failures": 0,
+        "maximum_sampled_usb_pending_ms": 4.0,
+        "maximum_reported_queue_up": 64.0,
+        "maximum_reported_queue_down": 15.0,
+        "station_joins": 0,
+        "station_leaves": 0,
+        "cpu_mhz_values": [
+          80
+        ],
+        "notes": "wifi_err/retry_n count failed API attempts; recovered counts frames eventually accepted; tx_drop counts actual Wi-Fi TX discarded frames. drop_down excludes tx_drop. Queue and memory peaks use firmware sampling, not continuous tracing. Byte counts are bridge payload counters, not app goodput."
+      },
+      "drop_up_clock_sensitivity_range": [
+        274,
+        274
+      ]
+    }
+  ]
+}

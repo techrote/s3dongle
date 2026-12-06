@@ -1,0 +1,14 @@
+{
+    "completed_utc":  "2026-10-24T15:45:54.2041046Z",
+    "seconds":  660,
+    "snaplen":  96,
+    "pcapng":  "C:\\s3dongle\\AP\\private\\captures\\lab-traffic-20261024-163445.pcapng",
+    "cue_path":  "C:\\s3dongle\\AP\\private\\captures\\lab-traffic-20261024-163445.start",
+    "label":  "lab-traffic-20261024-163445",
+    "started_utc":  "2026-10-24T15:34:48.7100129Z",
+    "stop_path":  "C:\\s3dongle\\AP\\private\\captures\\lab-traffic-20261024-163445.stop",
+    "component":  407,
+    "etl":  "C:\\s3dongle\\AP\\private\\captures\\lab-traffic-20261024-163445.etl",
+    "status":  "complete",
+    "client_ip":  "192.168.137.44"
+}

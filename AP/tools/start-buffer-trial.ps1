@@ -1,0 +1,1 @@
+throw 'Retired: these trial binaries use the production USB identity. Use build.ps1 (Lab profile), flash.ps1 (COM16), and monitor/start.ps1 with the lab CDC port and HTTP port 8767. No sharing changes are automatic.'

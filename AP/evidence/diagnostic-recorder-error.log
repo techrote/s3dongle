@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "C:\s3dongle\AP\tools\record-diagnostics.py", line 28, in <module>
+    line = stream.readline().decode('utf-8', errors='replace').strip()
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\_\AppData\Roaming\Python\Python312\site-packages\serial\serialwin32.py", line 275, in read
+    raise SerialException("ClearCommError failed ({!r})".format(ctypes.WinError()))
+serial.serialutil.SerialException: ClearCommError failed (PermissionError(13, 'The device does not recognize the command.', None, 22))

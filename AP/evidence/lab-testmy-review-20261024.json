@@ -1,0 +1,32 @@
+[
+  {
+    "label": "download",
+    "start": "2026-10-24T08:54:40.258249+00:00",
+    "end": "2026-10-24T09:00:00.231474+00:00",
+    "deltas": {
+      "up_bytes": 4459356,
+      "down_bytes": 212173805,
+      "drop_up": 0,
+      "drop_down": 0,
+      "drop_usb": 0,
+      "wifi_err": 620
+    },
+    "peak_temp": 56.9,
+    "min_heap": 100324
+  },
+  {
+    "label": "upload",
+    "start": "2026-10-24T09:02:30.221037+00:00",
+    "end": "2026-10-24T09:06:00.205897+00:00",
+    "deltas": {
+      "up_bytes": 110528570,
+      "down_bytes": 3171749,
+      "drop_up": 216,
+      "drop_down": 0,
+      "drop_usb": 0,
+      "wifi_err": 141
+    },
+    "peak_temp": 51.9,
+    "min_heap": 126368
+  }
+]

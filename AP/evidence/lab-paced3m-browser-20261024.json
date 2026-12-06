@@ -1,0 +1,34 @@
+{
+  "run": "mvmdx5gd",
+  "start": "2026-10-24T12:38:25.408Z",
+  "end": "2026-10-24T12:41:25.425Z",
+  "duration_s": 180.019,
+  "down_mbps": 2.710908692971297,
+  "up_browser_mbps": 0.799915564468195,
+  "up_confirmed_mbps": 0.7554758108866286,
+  "hidden_samples": 0,
+  "pauses": {
+    "up": {
+      "count": 36,
+      "approximate_total_s": 157.7,
+      "median_s": 3.3,
+      "max_s": 11.0
+    },
+    "down": {
+      "count": 3,
+      "approximate_total_s": 8.7,
+      "median_s": 2.9,
+      "max_s": 3.4
+    }
+  },
+  "request_outcomes": {
+    "up": {
+      "complete": 17,
+      "cancelled": 1
+    },
+    "down": {
+      "complete": 30,
+      "cancelled": 1
+    }
+  }
+}

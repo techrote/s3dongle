@@ -1,0 +1,94 @@
+esptool --chip esp32s3 --port COM15 --baud 460800 write-flash --flash_mode dio --flash_freq 80m --flash_size 4MB 0x0 bootloader/bootloader.bin 0x10000 s3_wifi_ap.bin 0x8000 partition_table/partition-table.bin
+WARNING: Deprecated: Option '--flash_mode' is deprecated. Use '--flash-mode' instead.
+WARNING: Deprecated: Option '--flash_freq' is deprecated. Use '--flash-freq' instead.
+WARNING: Deprecated: Option '--flash_size' is deprecated. Use '--flash-size' instead.
+esptool v5.6.0
+Serial port COM15:
+Connecting...
+Connected to ESP32-S3 on COM15:
+Chip type:          ESP32-S3 (QFN56) (revision v0.2)
+Features:           Wi-Fi, BT 5 (LE), Dual Core + LP Core, 240MHz, Embedded Flash 4MB (XMC), Embedded PSRAM 2MB (AP_3v3)
+Crystal frequency:  40MHz
+USB mode:           USB-Serial/JTAG
+MAC:                1c:29:04:be:83:60
+
+Uploading stub flasher...
+Running stub flasher...
+Stub flasher running.
+Changing baud rate to 460800...
+Changed.
+
+Configuring flash size...
+
+Writing 'bootloader/bootloader.bin' at 0x00000000...
+SHA digest in image updated.
+Flash will be erased from 0x00000000 to 0x00005fff...
+Compressed 20832 bytes to 13352...
+Writing at 0x00005160 ============================== 100.0% 13.04kB/13.04kB [0s] 
+Wrote 20832 bytes (13352 compressed) at 0x00000000 in 0.2 seconds (872.4 kbit/s).
+Verifying written data...
+Hash of data verified.
+
+Writing 's3_wifi_ap.bin' at 0x00010000...
+Flash will be erased from 0x00010000 to 0x000b6fff...
+Compressed 680096 bytes to 425946...
+Writing at 0x0001c468 =                                3.8% 16.00kB/415.96kB [0s] 
+Writing at 0x00025056 ==                               7.7% 32.00kB/415.96kB [0s] 
+Writing at 0x0002f1e9 ===                             11.5% 48.00kB/415.96kB [0s] 
+Writing at 0x00034fb8 ====>                           15.4% 64.00kB/415.96kB [0s] 
+Writing at 0x0003b741 =====>                          19.2% 80.00kB/415.96kB [0s] 
+Writing at 0x00041806 ======>                         23.1% 96.00kB/415.96kB [0s] 
+Writing at 0x00047816 ========                        26.9% 112.00kB/415.96kB [0s] 
+Writing at 0x0004d749 =========                       30.8% 128.00kB/415.96kB [0s] 
+Writing at 0x000533ea ==========                      34.6% 144.00kB/415.96kB [0s] 
+Writing at 0x00058cc2 ===========>                    38.5% 160.00kB/415.96kB [1s] 
+Writing at 0x0005dca5 ============>                   42.3% 176.00kB/415.96kB [1s] 
+Writing at 0x00063439 =============>                  46.2% 192.00kB/415.96kB [1s] 
+Writing at 0x00068b39 ===============                 50.0% 208.00kB/415.96kB [1s] 
+Writing at 0x0006dfe4 ================                53.9% 224.00kB/415.96kB [1s] 
+Writing at 0x00073564 =================               57.7% 240.00kB/415.96kB [1s] 
+Writing at 0x00078d30 ==================              61.5% 256.00kB/415.96kB [1s] 
+Writing at 0x0007eaa2 ===================>            65.4% 272.00kB/415.96kB [1s] 
+Writing at 0x00084707 ====================>           69.2% 288.00kB/415.96kB [1s] 
+Writing at 0x0008a457 =====================>          73.1% 304.00kB/415.96kB [1s] 
+Writing at 0x0008fb75 =======================         76.9% 320.00kB/415.96kB [1s] 
+Writing at 0x00095dac ========================        80.8% 336.00kB/415.96kB [1s] 
+Writing at 0x0009e408 =========================       84.6% 352.00kB/415.96kB [2s] 
+Writing at 0x000a4135 ==========================>     88.5% 368.00kB/415.96kB [2s] 
+Writing at 0x000aa507 ===========================>    92.3% 384.00kB/415.96kB [2s] 
+Writing at 0x000b03c7 ============================>   96.2% 400.00kB/415.96kB [2s] 
+Writing at 0x000b60a0 ============================== 100.0% 415.96kB/415.96kB [2s] 
+Wrote 680096 bytes (425946 compressed) at 0x00010000 in 2.4 seconds (2296.6 kbit/s).
+Verifying written data...
+Hash of data verified.
+
+Writing 'partition_table/partition-table.bin' at 0x00008000...
+Flash will be erased from 0x00008000 to 0x00008fff...
+Compressed 3072 bytes to 103...
+Writing at 0x00008c00 ============================== 100.0% 103B/103B [0s] 
+Wrote 3072 bytes (103 compressed) at 0x00008000 in 0.1 seconds (361.4 kbit/s).
+Verifying written data...
+Hash of data verified.
+
+Hard resetting via RTS pin...
+esptool v5.6.0
+Serial port COM15:
+Connecting...
+Connected to ESP32-S3 on COM15:
+Chip type:          ESP32-S3 (QFN56) (revision v0.2)
+Features:           Wi-Fi, BT 5 (LE), Dual Core + LP Core, 240MHz, Embedded Flash 4MB (XMC), Embedded PSRAM 2MB (AP_3v3)
+Crystal frequency:  40MHz
+USB mode:           USB-Serial/JTAG
+MAC:                1c:29:04:be:83:60
+
+Uploading stub flasher...
+Running stub flasher...
+Stub flasher running.
+
+
+Hard resetting with a watchdog...
+
+ERROR: A serial exception error occurred: Cannot configure port, something went wrong. Original message: OSError(22, 'A device which does not exist was specified.', None, 433)
+Note: This error originates from pySerial. It is likely not a problem with esptool, but with the hardware connection or drivers.
+For troubleshooting steps visit: https://docs.espressif.com/projects/esptool/en/latest/troubleshooting.html
+S3 USB Ethernet device started successfully.

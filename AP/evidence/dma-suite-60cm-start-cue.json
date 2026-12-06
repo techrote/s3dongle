@@ -1,0 +1,10 @@
+{
+  "delay_seconds": 25,
+  "firmware": "esp_tinyusb3-dma",
+  "cpu_mhz": 80,
+  "log": "C:\\s3dongle\\AP\\evidence\\firmware-diagnostics-lab-esp-tinyusb3-dma-u64d16-core0-20261024-195215.log",
+  "cue_utc": "2026-10-24T18:57:43.4550539Z",
+  "note": "Approximate start from user cue; align with browser export afterwards",
+  "distance_cm": 60,
+  "expected_start_utc": "2026-10-24T18:58:08.4550539Z"
+}
