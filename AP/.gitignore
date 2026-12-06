@@ -28,3 +28,6 @@ firmware-dma/main/ap_credentials.h
 tests/build/
 evidence/firmware-diagnostics-*.command.json
 evidence/firmware-diagnostics-*.command.tmp
+firmware/build-local-only/
+firmware/build-lab-local-only/
+firmware/.pio/

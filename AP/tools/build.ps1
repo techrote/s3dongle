@@ -9,7 +9,8 @@ param([string]$IdfPath = 'C:\Users\_\.codex\esp-idf-v5.5.5',
       [ValidateSet('b','bg','bgn')][string]$WifiProtocol = 'bgn',
       [ValidateRange(0,10000)][int]$UploadLimitKbps = 0,
       [ValidateRange(0,10000)][int]$DownloadLimitKbps = 0,
-      [ValidateSet('Lab','Production')][string]$Profile = 'Lab')
+      [ValidateSet('Lab','Production')][string]$Profile = 'Lab',
+      [switch]$LocalOnly)
 $ErrorActionPreference = 'Stop'
 $env:IDF_TOOLS_PATH = $IdfToolsPath
 . (Join-Path $IdfPath 'export.ps1')
@@ -33,7 +34,11 @@ if ($Profile -eq 'Lab') {
     if (!(Test-Path (Join-Path $project 'main\ap_credentials.h'))) { throw 'Missing production credentials; never generate replacements implicitly' }
 }
 $protocolBitmap = @{b=1;bg=3;bgn=7}[$WifiProtocol]
-idf.py -C $project -B $build @extra -D "S3_USB_TASK_CORE=$UsbTaskCore" -D "S3_BOOT_CLOCK_BUTTON=$BootClockButton" -D "S3_WIFI_PROTOCOL=$protocolBitmap" -D "S3_UPSTREAM_BUFFERS=$UpstreamBuffers" -D "S3_DOWNSTREAM_BUFFERS=$DownstreamBuffers" -D "S3_USB_IDLE_CREDIT=$UsbIdleCredit" -D "S3_WIFI_TX_CORE=$WifiTxCore" -D "S3_UPLOAD_LIMIT_KBPS=$UploadLimitKbps" -D "S3_DOWNLOAD_LIMIT_KBPS=$DownloadLimitKbps" build
+$networkMode = if ($LocalOnly) { 'ON' } else { 'OFF' }
+if ($LocalOnly) {
+    $build += '-local-only'
+}
+idf.py -C $project -B $build @extra -D "S3_LOCAL_ONLY_AP=$networkMode" -D "S3_USB_TASK_CORE=$UsbTaskCore" -D "S3_BOOT_CLOCK_BUTTON=$BootClockButton" -D "S3_WIFI_PROTOCOL=$protocolBitmap" -D "S3_UPSTREAM_BUFFERS=$UpstreamBuffers" -D "S3_DOWNSTREAM_BUFFERS=$DownstreamBuffers" -D "S3_USB_IDLE_CREDIT=$UsbIdleCredit" -D "S3_WIFI_TX_CORE=$WifiTxCore" -D "S3_UPLOAD_LIMIT_KBPS=$UploadLimitKbps" -D "S3_DOWNLOAD_LIMIT_KBPS=$DownloadLimitKbps" build
 if ($LASTEXITCODE -ne 0) { throw 'Firmware build failed' }
 if ($Profile -eq 'Lab') {
     @{profile='Lab';mac=$lab.mac;usb_serial=$lab.usb_serial;ssid=$lab.ssid;upstream_buffers=$UpstreamBuffers;downstream_buffers=$DownstreamBuffers;upload_limit_kbps=$UploadLimitKbps;download_limit_kbps=$DownloadLimitKbps;usb_task_core=$UsbTaskCore;wifi_tx_core=$WifiTxCore;wifi_protocol=$WifiProtocol;boot_clock_button=$BootClockButton;sha256=(Get-FileHash (Join-Path $build 's3_wifi_ap.bin')).Hash} |

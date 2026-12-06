@@ -4,6 +4,16 @@
 #include "freertos/FreeRTOS.h"
 #include "freertos/queue.h"
 #include "esp_event.h"
+#if S3_LOCAL_ONLY_AP
+#include "esp_netif.h"
+#include "esp_netif_defaults.h"
+#include "lwip/ip4_addr.h"
+#include "dhcpserver/dhcpserver.h"
+static esp_netif_t *printer_ap;
+#if defined(CONFIG_LWIP_IP_FORWARD) || defined(CONFIG_LWIP_IPV4_NAPT)
+#error "Local-only AP must not forward or NAT IPv4"
+#endif
+#endif
 #include "esp_wifi.h"
 #include "esp_private/wifi.h"
 #include "esp_system.h"
@@ -69,6 +79,20 @@ static esp_err_t enqueue(path_t *path, const void *data, uint16_t len, uint32_t 
 static esp_err_t wifi_rx(void *buffer, uint16_t len, void *eb)
 {
     metrics.wifi_rx++;
+#if S3_LOCAL_ONLY_AP
+    const uint8_t *f = buffer;
+    if (printer_ap && f != NULL && len >= 42) {
+        const unsigned ihl = (unsigned)(f[14] & 0x0f) * 4u;
+        const bool dhcp = f[12] == 8 && f[13] == 0 && (f[14] >> 4) == 4 &&
+                          ihl >= 20 && (unsigned)len >= 14 + ihl + 8 &&
+                          f[23] == 17 && (f[20] & 0x3f) == 0 && f[21] == 0 &&
+                          f[14 + ihl] == 0 && f[15 + ihl] == 68 &&
+                          f[16 + ihl] == 0 && f[17 + ihl] == 67;
+        const bool local_arp = f[12] == 8 && f[13] == 6 &&
+                               f[38] == 192 && f[39] == 168 && f[40] == 84 && f[41] == 1;
+        if (dhcp || local_arp) return esp_netif_receive(printer_ap, buffer, len, eb);
+    }
+#endif
     esp_err_t err = enqueue(&upstream, buffer, len, tinyusb_net_session());
     if (err != ESP_OK) {
         metrics.drop_up++;
@@ -311,6 +335,15 @@ static void station_event(void *arg, esp_event_base_t base, int32_t id, void *da
     }
 }
 
+#if S3_LOCAL_ONLY_AP
+static void printer_ap_up(void *arg, esp_event_base_t base, int32_t id, void *data)
+{
+    (void)arg; (void)base; (void)id; (void)data;
+    esp_err_t started = esp_netif_dhcps_start(printer_ap);
+    if (started != ESP_ERR_ESP_NETIF_DHCP_ALREADY_STARTED) ESP_ERROR_CHECK(started);
+    ESP_ERROR_CHECK(esp_wifi_internal_reg_rxcb(WIFI_IF_AP, wifi_rx));
+}
+#endif
 void app_main(void)
 {
     esp_err_t err = nvs_flash_init();
@@ -319,7 +352,27 @@ void app_main(void)
         err = nvs_flash_init();
     }
     ESP_ERROR_CHECK(err);
+#if S3_LOCAL_ONLY_AP
+    ESP_ERROR_CHECK(esp_netif_init());
+#endif
     ESP_ERROR_CHECK(esp_event_loop_create_default());
+#if S3_LOCAL_ONLY_AP
+    printer_ap = esp_netif_create_default_wifi_ap();
+    configASSERT(printer_ap != NULL);
+    ESP_ERROR_CHECK(esp_event_handler_register(WIFI_EVENT, WIFI_EVENT_AP_START, printer_ap_up, NULL));
+    esp_netif_ip_info_t ip = {0};
+    IP4_ADDR(&ip.ip, 192, 168, 84, 1);
+    IP4_ADDR(&ip.netmask, 255, 255, 255, 0);
+    esp_err_t stopped = esp_netif_dhcps_stop(printer_ap);
+    if (stopped != ESP_ERR_ESP_NETIF_DHCP_ALREADY_STOPPED) ESP_ERROR_CHECK(stopped);
+    ESP_ERROR_CHECK(esp_netif_set_ip_info(printer_ap, &ip));
+    dhcps_lease_t lease = {.enable = true};
+    IP4_ADDR(&lease.start_ip, 192, 168, 84, 100);
+    IP4_ADDR(&lease.end_ip, 192, 168, 84, 110);
+    ESP_ERROR_CHECK(esp_netif_dhcps_option(printer_ap, ESP_NETIF_OP_SET, ESP_NETIF_REQUESTED_IP_ADDRESS, &lease, sizeof(lease)));
+    dhcps_offer_t no_router = OFFER_START;
+    ESP_ERROR_CHECK(esp_netif_dhcps_option(printer_ap, ESP_NETIF_OP_SET, ESP_NETIF_ROUTER_SOLICITATION_ADDRESS, &no_router, sizeof(no_router)));
+#endif
     ESP_ERROR_CHECK(esp_event_handler_register(WIFI_EVENT, WIFI_EVENT_AP_STACONNECTED, station_event, NULL));
     ESP_ERROR_CHECK(esp_event_handler_register(WIFI_EVENT, WIFI_EVENT_AP_STADISCONNECTED, station_event, NULL));
     path_init(&upstream, upstream_pool, UPSTREAM_FRAME_COUNT);
@@ -340,7 +393,9 @@ void app_main(void)
     ESP_ERROR_CHECK(esp_wifi_set_config(WIFI_IF_AP, &ap));
     ESP_ERROR_CHECK(esp_wifi_start());
     metrics.wifi_start_bytes = (int32_t)after_init - (int32_t)esp_get_free_heap_size();
+#if !S3_LOCAL_ONLY_AP
     ESP_ERROR_CHECK(esp_wifi_internal_reg_rxcb(WIFI_IF_AP, wifi_rx));
+#endif
     metrics_start(&metrics, upstream.ready, downstream.ready);
     configASSERT(xTaskCreatePinnedToCore(wifi_tx_task, "wifi_tx", 4096,
                                        NULL, 4, NULL, WIFI_TX_CORE) == pdPASS);
