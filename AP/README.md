@@ -1,5 +1,7 @@
 # S3 Ethernet Wi-Fi access point
 
+**Two distinct profiles:** this page documents [Windows Internet Connection Sharing](docs/LOCAL-SETUP.md). For a printer or other isolated device, use the [local-only USB AP](docs/LOCAL-ONLY-AP.md) instead.
+
 ## Publication status (6 December 2026)
 
 This publishes the preserved October AP solution and its experimental variants.
@@ -57,7 +59,7 @@ The working board (MAC 1c:29:04:be:83:60, COM14, Ethernet 3,
 SSID S3-Ethernet) keeps its existing firmware and is now unplugged. The user explicitly
 authorized moving sharing to the lab after unplugging it. Its old monitor
 remains on port 8766 with stale telemetry. **Do not flash the working board.**
-Sharing is now verified as **Ethernet â†’ Ethernet 4**, gateway 192.168.137.1/24.
+Sharing is now verified as **Ethernet Ã¢â€ â€™ Ethernet 4**, gateway 192.168.137.1/24.
 The phone can join S3-Ethernet-Lab for Internet tests.
 
 `tools/build.ps1` now defaults to an isolated Lab profile (`build-lab`,
@@ -292,7 +294,7 @@ Temperature diagnostics are sampled once per second in a separate low-priority
 task: `temp_c` is the internal die temperature in Celsius, `temp_max_c` is the
 highest valid sample since boot, and `temp_err=0x0` means the last read succeeded.
 An invalid reading is reported as `nan` with an error code rather than reusing
-a stale value. Overlapping 20â€“100 C and 50â€“125 C sensor ranges are used as the
+a stale value. Overlapping 20Ã¢â‚¬â€œ100 C and 50Ã¢â‚¬â€œ125 C sensor ranges are used as the
 chip warms/cools. Readings are approximate and do not by themselves diagnose
 overheating. The recorder also appends `AP/evidence/temperature-readings.csv`
 with PC UTC timestamps, device uptime, temperatures, errors and packet counters.
