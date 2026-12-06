@@ -1,0 +1,1795 @@
+[
+  {
+    "run_id": "mvmrhcdm",
+    "started_utc": "2026-10-24T18:57:57.226Z",
+    "ended_utc": "2026-10-24T19:01:51.229Z",
+    "completed_stages": 8,
+    "reason": "Suite complete",
+    "file": "connection-lab-mvmrhcdm-60cm.json",
+    "actual_distance_cm": 60,
+    "clock_correlation": [
+      [
+        0.940311763364049,
+        2
+      ],
+      [
+        0.8705643940059308,
+        5
+      ],
+      [
+        0.8241497739802023,
+        1
+      ],
+      [
+        0.788982853475944,
+        4
+      ]
+    ],
+    "offset_seconds": 2,
+    "stages": [
+      {
+        "stage_index": 1,
+        "stage_name": "Browsing",
+        "started_utc": "2026-10-24T18:58:02.273Z",
+        "ended_utc": "2026-10-24T18:58:27.279Z",
+        "duration_s": 25.006,
+        "reason": "Time limit reached",
+        "request_errors": 0,
+        "down_mbps": 1.6450717427817325,
+        "up_completed_mbps": 0.0,
+        "up_browser_mbps": 0.0,
+        "hidden_samples": 0,
+        "outcomes": {
+          "complete": 65,
+          "cancelled": 4
+        },
+        "pauses": {
+          "down": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          },
+          "up": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          }
+        },
+        "down_one_second_max_mbps": 4.5804,
+        "up_one_second_max_mbps": 0,
+        "firmware": {
+          "coverage": "complete",
+          "samples": 25,
+          "drop_up": 0,
+          "drop_down": 0,
+          "drop_usb": 0,
+          "wifi_rx": 2139,
+          "usb_tx": 2139,
+          "usb_rx": 3542,
+          "wifi_tx": 3539,
+          "alloc_fail": 0,
+          "joins": 0,
+          "leaves": 0,
+          "tx_drop": 3,
+          "tx_timeout": 3,
+          "retry_n": 213,
+          "recovered": 5,
+          "rx_hold_n": 7,
+          "rx_resume": 7,
+          "usb_session": 0,
+          "min_heap_20ms": 82288.0,
+          "min_largest_block": 77824.0,
+          "max_usb_pending_ms": 0.0,
+          "q_up_hi": 28.0,
+          "q_down_hi": 15.0,
+          "q_up_empty_samples": 24,
+          "rssi_min": -61.0,
+          "rssi_max": -59.0,
+          "cpu_values": [
+            80
+          ],
+          "boot_counts": [
+            0
+          ]
+        }
+      },
+      {
+        "stage_index": 2,
+        "stage_name": "Download \u00b7 1 request",
+        "started_utc": "2026-10-24T18:58:30.434Z",
+        "ended_utc": "2026-10-24T18:58:55.449Z",
+        "duration_s": 25.015,
+        "reason": "Time limit reached",
+        "request_errors": 0,
+        "down_mbps": 5.486491784929043,
+        "up_completed_mbps": 0.0,
+        "up_browser_mbps": 0.0,
+        "hidden_samples": 0,
+        "outcomes": {
+          "complete": 8,
+          "cancelled": 1
+        },
+        "pauses": {
+          "down": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          },
+          "up": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          }
+        },
+        "down_one_second_max_mbps": 11.2443,
+        "up_one_second_max_mbps": 0,
+        "firmware": {
+          "coverage": "complete",
+          "samples": 25,
+          "drop_up": 0,
+          "drop_down": 0,
+          "drop_usb": 0,
+          "wifi_rx": 6521,
+          "usb_tx": 6521,
+          "usb_rx": 12273,
+          "wifi_tx": 12265,
+          "alloc_fail": 0,
+          "joins": 0,
+          "leaves": 0,
+          "tx_drop": 3,
+          "tx_timeout": 3,
+          "retry_n": 1065,
+          "recovered": 236,
+          "rx_hold_n": 134,
+          "rx_resume": 134,
+          "usb_session": 0,
+          "min_heap_20ms": 73948.0,
+          "min_largest_block": 31744.0,
+          "max_usb_pending_ms": 1.0,
+          "q_up_hi": 22.0,
+          "q_down_hi": 15.0,
+          "q_up_empty_samples": 24,
+          "rssi_min": -60.0,
+          "rssi_max": -58.0,
+          "cpu_values": [
+            80
+          ],
+          "boot_counts": [
+            0
+          ]
+        }
+      },
+      {
+        "stage_index": 3,
+        "stage_name": "Upload \u00b7 1 request",
+        "started_utc": "2026-10-24T18:58:58.823Z",
+        "ended_utc": "2026-10-24T18:59:23.846Z",
+        "duration_s": 25.022,
+        "reason": "Time limit reached",
+        "request_errors": 0,
+        "down_mbps": 0.0,
+        "up_completed_mbps": 4.156342418671569,
+        "up_browser_mbps": 4.47606106626169,
+        "hidden_samples": 0,
+        "outcomes": {
+          "complete": 14,
+          "cancelled": 1
+        },
+        "pauses": {
+          "down": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          },
+          "up": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          }
+        },
+        "down_one_second_max_mbps": 0,
+        "up_one_second_max_mbps": 8,
+        "firmware": {
+          "coverage": "complete",
+          "samples": 25,
+          "drop_up": 192,
+          "drop_down": 0,
+          "drop_usb": 0,
+          "wifi_rx": 10184,
+          "usb_tx": 9938,
+          "usb_rx": 5347,
+          "wifi_tx": 5347,
+          "alloc_fail": 0,
+          "joins": 0,
+          "leaves": 0,
+          "tx_drop": 0,
+          "tx_timeout": 0,
+          "retry_n": 0,
+          "recovered": 0,
+          "rx_hold_n": 0,
+          "rx_resume": 0,
+          "usb_session": 0,
+          "min_heap_20ms": 122236.0,
+          "min_largest_block": 81920.0,
+          "max_usb_pending_ms": 2.0,
+          "q_up_hi": 63.0,
+          "q_down_hi": 0.0,
+          "q_up_empty_samples": 3,
+          "rssi_min": -61.0,
+          "rssi_max": -58.0,
+          "cpu_values": [
+            80
+          ],
+          "boot_counts": [
+            0
+          ]
+        }
+      },
+      {
+        "stage_index": 4,
+        "stage_name": "Both ways \u00b7 1 each",
+        "started_utc": "2026-10-24T18:59:27.122Z",
+        "ended_utc": "2026-10-24T18:59:52.128Z",
+        "duration_s": 25.008,
+        "reason": "Time limit reached",
+        "request_errors": 0,
+        "down_mbps": 4.904869801663468,
+        "up_completed_mbps": 0.9596928982725528,
+        "up_browser_mbps": 1.2058861164427384,
+        "hidden_samples": 0,
+        "outcomes": {
+          "complete": 11,
+          "cancelled": 2
+        },
+        "pauses": {
+          "down": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          },
+          "up": {
+            "count": 6,
+            "total_s": 22.3,
+            "maximum_s": 6.4
+          }
+        },
+        "down_one_second_max_mbps": 6.9313,
+        "up_one_second_max_mbps": 6.8881,
+        "firmware": {
+          "coverage": "complete",
+          "samples": 25,
+          "drop_up": 96,
+          "drop_down": 0,
+          "drop_usb": 0,
+          "wifi_rx": 7968,
+          "usb_tx": 7872,
+          "usb_rx": 12153,
+          "wifi_tx": 12153,
+          "alloc_fail": 0,
+          "joins": 0,
+          "leaves": 0,
+          "tx_drop": 0,
+          "tx_timeout": 0,
+          "retry_n": 789,
+          "recovered": 248,
+          "rx_hold_n": 148,
+          "rx_resume": 148,
+          "usb_session": 0,
+          "min_heap_20ms": 73948.0,
+          "min_largest_block": 31744.0,
+          "max_usb_pending_ms": 3.0,
+          "q_up_hi": 63.0,
+          "q_down_hi": 15.0,
+          "q_up_empty_samples": 18,
+          "rssi_min": -60.0,
+          "rssi_max": -59.0,
+          "cpu_values": [
+            80
+          ],
+          "boot_counts": [
+            0
+          ]
+        }
+      },
+      {
+        "stage_index": 5,
+        "stage_name": "Download \u00b7 4 requests",
+        "started_utc": "2026-10-24T18:59:55.240Z",
+        "ended_utc": "2026-10-24T19:00:20.248Z",
+        "duration_s": 25.007,
+        "reason": "Time limit reached",
+        "request_errors": 0,
+        "down_mbps": 5.833336905666413,
+        "up_completed_mbps": 0.0,
+        "up_browser_mbps": 0.0,
+        "hidden_samples": 0,
+        "outcomes": {
+          "complete": 9,
+          "cancelled": 4
+        },
+        "pauses": {
+          "down": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          },
+          "up": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          }
+        },
+        "down_one_second_max_mbps": 8.246,
+        "up_one_second_max_mbps": 0,
+        "firmware": {
+          "coverage": "complete",
+          "samples": 25,
+          "drop_up": 0,
+          "drop_down": 0,
+          "drop_usb": 0,
+          "wifi_rx": 6459,
+          "usb_tx": 6459,
+          "usb_rx": 12670,
+          "wifi_tx": 12670,
+          "alloc_fail": 0,
+          "joins": 0,
+          "leaves": 0,
+          "tx_drop": 0,
+          "tx_timeout": 0,
+          "retry_n": 603,
+          "recovered": 205,
+          "rx_hold_n": 97,
+          "rx_resume": 97,
+          "usb_session": 0,
+          "min_heap_20ms": 73948.0,
+          "min_largest_block": 31744.0,
+          "max_usb_pending_ms": 1.0,
+          "q_up_hi": 9.0,
+          "q_down_hi": 15.0,
+          "q_up_empty_samples": 24,
+          "rssi_min": -58.0,
+          "rssi_max": -58.0,
+          "cpu_values": [
+            80
+          ],
+          "boot_counts": [
+            0
+          ]
+        }
+      },
+      {
+        "stage_index": 6,
+        "stage_name": "Upload \u00b7 4 requests",
+        "started_utc": "2026-10-24T19:00:23.597Z",
+        "ended_utc": "2026-10-24T19:00:48.603Z",
+        "duration_s": 25.006,
+        "reason": "Time limit reached",
+        "request_errors": 0,
+        "down_mbps": 0.0,
+        "up_completed_mbps": 4.478925057986083,
+        "up_browser_mbps": 5.464104294969207,
+        "hidden_samples": 0,
+        "outcomes": {
+          "complete": 15,
+          "cancelled": 4
+        },
+        "pauses": {
+          "down": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          },
+          "up": {
+            "count": 1,
+            "total_s": 2.5,
+            "maximum_s": 2.5
+          }
+        },
+        "down_one_second_max_mbps": 0,
+        "up_one_second_max_mbps": 17.2047,
+        "firmware": {
+          "coverage": "complete",
+          "samples": 25,
+          "drop_up": 165,
+          "drop_down": 0,
+          "drop_usb": 0,
+          "wifi_rx": 11095,
+          "usb_tx": 10891,
+          "usb_rx": 6459,
+          "wifi_tx": 6459,
+          "alloc_fail": 0,
+          "joins": 0,
+          "leaves": 0,
+          "tx_drop": 0,
+          "tx_timeout": 0,
+          "retry_n": 131,
+          "recovered": 45,
+          "rx_hold_n": 0,
+          "rx_resume": 0,
+          "usb_session": 0,
+          "min_heap_20ms": 119772.0,
+          "min_largest_block": 77824.0,
+          "max_usb_pending_ms": 1.0,
+          "q_up_hi": 63.0,
+          "q_down_hi": 10.0,
+          "q_up_empty_samples": 0,
+          "rssi_min": -61.0,
+          "rssi_max": -59.0,
+          "cpu_values": [
+            80
+          ],
+          "boot_counts": [
+            0
+          ]
+        }
+      },
+      {
+        "stage_index": 7,
+        "stage_name": "Both ways \u00b7 4 each",
+        "started_utc": "2026-10-24T19:00:51.977Z",
+        "ended_utc": "2026-10-24T19:01:16.982Z",
+        "duration_s": 25.005,
+        "reason": "Time limit reached",
+        "request_errors": 0,
+        "down_mbps": 4.6941514097180566,
+        "up_completed_mbps": 0.9598080383923215,
+        "up_browser_mbps": 2.065916416716657,
+        "hidden_samples": 0,
+        "outcomes": {
+          "complete": 9,
+          "cancelled": 8
+        },
+        "pauses": {
+          "down": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          },
+          "up": {
+            "count": 4,
+            "total_s": 12.1,
+            "maximum_s": 3.5
+          }
+        },
+        "down_one_second_max_mbps": 8.4645,
+        "up_one_second_max_mbps": 11.6234,
+        "firmware": {
+          "coverage": "complete",
+          "samples": 25,
+          "drop_up": 199,
+          "drop_down": 0,
+          "drop_usb": 0,
+          "wifi_rx": 8975,
+          "usb_tx": 8822,
+          "usb_rx": 12754,
+          "wifi_tx": 12754,
+          "alloc_fail": 0,
+          "joins": 0,
+          "leaves": 0,
+          "tx_drop": 0,
+          "tx_timeout": 0,
+          "retry_n": 895,
+          "recovered": 240,
+          "rx_hold_n": 123,
+          "rx_resume": 123,
+          "usb_session": 0,
+          "min_heap_20ms": 73948.0,
+          "min_largest_block": 31744.0,
+          "max_usb_pending_ms": 3.0,
+          "q_up_hi": 63.0,
+          "q_down_hi": 15.0,
+          "q_up_empty_samples": 11,
+          "rssi_min": -66.0,
+          "rssi_max": -60.0,
+          "cpu_values": [
+            80
+          ],
+          "boot_counts": [
+            0
+          ]
+        }
+      },
+      {
+        "stage_index": 8,
+        "stage_name": "Browsing during upload",
+        "started_utc": "2026-10-24T19:01:26.197Z",
+        "ended_utc": "2026-10-24T19:01:51.203Z",
+        "duration_s": 25.006,
+        "reason": "Time limit reached",
+        "request_errors": 0,
+        "down_mbps": 1.2523301607614172,
+        "up_completed_mbps": 3.519155402703351,
+        "up_browser_mbps": 3.8390786211309287,
+        "hidden_samples": 0,
+        "outcomes": {
+          "complete": 61,
+          "cancelled": 5
+        },
+        "pauses": {
+          "down": {
+            "count": 1,
+            "total_s": 3.2,
+            "maximum_s": 3.2
+          },
+          "up": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          }
+        },
+        "down_one_second_max_mbps": 4.625,
+        "up_one_second_max_mbps": 7.984,
+        "firmware": {
+          "coverage": "complete",
+          "samples": 25,
+          "drop_up": 92,
+          "drop_down": 0,
+          "drop_usb": 0,
+          "wifi_rx": 9870,
+          "usb_tx": 9743,
+          "usb_rx": 7441,
+          "wifi_tx": 7441,
+          "alloc_fail": 0,
+          "joins": 0,
+          "leaves": 0,
+          "tx_drop": 0,
+          "tx_timeout": 0,
+          "retry_n": 333,
+          "recovered": 79,
+          "rx_hold_n": 31,
+          "rx_resume": 31,
+          "usb_session": 0,
+          "min_heap_20ms": 73948.0,
+          "min_largest_block": 31744.0,
+          "max_usb_pending_ms": 2.0,
+          "q_up_hi": 63.0,
+          "q_down_hi": 15.0,
+          "q_up_empty_samples": 5,
+          "rssi_min": -62.0,
+          "rssi_max": -59.0,
+          "cpu_values": [
+            80
+          ],
+          "boot_counts": [
+            0
+          ]
+        }
+      }
+    ],
+    "firmware": {
+      "coverage": "complete",
+      "samples": 234,
+      "drop_up": 831,
+      "drop_down": 0,
+      "drop_usb": 0,
+      "wifi_rx": 70065,
+      "usb_tx": 69199,
+      "usb_rx": 80761,
+      "wifi_tx": 80755,
+      "alloc_fail": 0,
+      "joins": 0,
+      "leaves": 0,
+      "tx_drop": 6,
+      "tx_timeout": 6,
+      "retry_n": 4404,
+      "recovered": 1168,
+      "rx_hold_n": 608,
+      "rx_resume": 608,
+      "usb_session": 0,
+      "min_heap_20ms": 73608.0,
+      "min_largest_block": 31744.0,
+      "max_usb_pending_ms": 3.0,
+      "q_up_hi": 63.0,
+      "q_down_hi": 15.0,
+      "q_up_empty_samples": 136,
+      "rssi_min": -66.0,
+      "rssi_max": -58.0,
+      "cpu_values": [
+        80
+      ],
+      "boot_counts": [
+        0
+      ]
+    },
+    "total_pause_events": {
+      "down": 1,
+      "up": 11
+    },
+    "total_pause_seconds": {
+      "down": 3.2,
+      "up": 36.9
+    }
+  },
+  {
+    "run_id": "mvmrol7z",
+    "started_utc": "2026-10-24T19:03:35.279Z",
+    "ended_utc": "2026-10-24T19:07:28.851Z",
+    "completed_stages": 8,
+    "reason": "Suite complete",
+    "file": "connection-lab-mvmrol7z-120cm.json",
+    "actual_distance_cm": 180,
+    "clock_correlation": [
+      [
+        0.8637112506702679,
+        2
+      ],
+      [
+        0.8106265638313475,
+        5
+      ],
+      [
+        0.763478906432162,
+        3
+      ],
+      [
+        0.7286886443032162,
+        6
+      ]
+    ],
+    "offset_seconds": 2,
+    "stages": [
+      {
+        "stage_index": 1,
+        "stage_name": "Browsing",
+        "started_utc": "2026-10-24T19:03:40.429Z",
+        "ended_utc": "2026-10-24T19:04:05.435Z",
+        "duration_s": 25.005,
+        "reason": "Time limit reached",
+        "request_errors": 0,
+        "down_mbps": 1.5967014597080584,
+        "up_completed_mbps": 0.0,
+        "up_browser_mbps": 0.0,
+        "hidden_samples": 0,
+        "outcomes": {
+          "complete": 64,
+          "cancelled": 4
+        },
+        "pauses": {
+          "down": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          },
+          "up": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          }
+        },
+        "down_one_second_max_mbps": 4.3635,
+        "up_one_second_max_mbps": 0,
+        "firmware": {
+          "coverage": "complete",
+          "samples": 25,
+          "drop_up": 0,
+          "drop_down": 0,
+          "drop_usb": 0,
+          "wifi_rx": 2061,
+          "usb_tx": 2061,
+          "usb_rx": 3548,
+          "wifi_tx": 3542,
+          "alloc_fail": 0,
+          "joins": 0,
+          "leaves": 0,
+          "tx_drop": 6,
+          "tx_timeout": 6,
+          "retry_n": 473,
+          "recovered": 48,
+          "rx_hold_n": 9,
+          "rx_resume": 9,
+          "usb_session": 0,
+          "min_heap_20ms": 73948.0,
+          "min_largest_block": 31744.0,
+          "max_usb_pending_ms": 0.0,
+          "q_up_hi": 7.0,
+          "q_down_hi": 15.0,
+          "q_up_empty_samples": 25,
+          "rssi_min": -56.0,
+          "rssi_max": -53.0,
+          "cpu_values": [
+            80
+          ],
+          "boot_counts": [
+            0
+          ]
+        }
+      },
+      {
+        "stage_index": 2,
+        "stage_name": "Download \u00b7 1 request",
+        "started_utc": "2026-10-24T19:04:08.586Z",
+        "ended_utc": "2026-10-24T19:04:33.596Z",
+        "duration_s": 25.01,
+        "reason": "Time limit reached",
+        "request_errors": 0,
+        "down_mbps": 5.42873506597361,
+        "up_completed_mbps": 0.0,
+        "up_browser_mbps": 0.0,
+        "hidden_samples": 0,
+        "outcomes": {
+          "complete": 8,
+          "cancelled": 1
+        },
+        "pauses": {
+          "down": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          },
+          "up": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          }
+        },
+        "down_one_second_max_mbps": 6.1936,
+        "up_one_second_max_mbps": 0,
+        "firmware": {
+          "coverage": "complete",
+          "samples": 25,
+          "drop_up": 0,
+          "drop_down": 0,
+          "drop_usb": 0,
+          "wifi_rx": 5793,
+          "usb_tx": 5793,
+          "usb_rx": 12088,
+          "wifi_tx": 12085,
+          "alloc_fail": 0,
+          "joins": 0,
+          "leaves": 0,
+          "tx_drop": 3,
+          "tx_timeout": 3,
+          "retry_n": 1139,
+          "recovered": 233,
+          "rx_hold_n": 123,
+          "rx_resume": 123,
+          "usb_session": 0,
+          "min_heap_20ms": 73608.0,
+          "min_largest_block": 31744.0,
+          "max_usb_pending_ms": 0.0,
+          "q_up_hi": 17.0,
+          "q_down_hi": 15.0,
+          "q_up_empty_samples": 25,
+          "rssi_min": -59.0,
+          "rssi_max": -51.0,
+          "cpu_values": [
+            80
+          ],
+          "boot_counts": [
+            0
+          ]
+        }
+      },
+      {
+        "stage_index": 3,
+        "stage_name": "Upload \u00b7 1 request",
+        "started_utc": "2026-10-24T19:04:36.960Z",
+        "ended_utc": "2026-10-24T19:05:01.968Z",
+        "duration_s": 25.01,
+        "reason": "Time limit reached",
+        "request_errors": 0,
+        "down_mbps": 0.0,
+        "up_completed_mbps": 4.478208716513395,
+        "up_browser_mbps": 4.798080767692922,
+        "hidden_samples": 0,
+        "outcomes": {
+          "complete": 15,
+          "cancelled": 1
+        },
+        "pauses": {
+          "down": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          },
+          "up": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          }
+        },
+        "down_one_second_max_mbps": 0,
+        "up_one_second_max_mbps": 8,
+        "firmware": {
+          "coverage": "complete",
+          "samples": 25,
+          "drop_up": 29,
+          "drop_down": 0,
+          "drop_usb": 0,
+          "wifi_rx": 10390,
+          "usb_tx": 10298,
+          "usb_rx": 5390,
+          "wifi_tx": 5390,
+          "alloc_fail": 0,
+          "joins": 0,
+          "leaves": 0,
+          "tx_drop": 0,
+          "tx_timeout": 0,
+          "retry_n": 0,
+          "recovered": 0,
+          "rx_hold_n": 0,
+          "rx_resume": 0,
+          "usb_session": 0,
+          "min_heap_20ms": 121812.0,
+          "min_largest_block": 81920.0,
+          "max_usb_pending_ms": 2.0,
+          "q_up_hi": 63.0,
+          "q_down_hi": 0.0,
+          "q_up_empty_samples": 2,
+          "rssi_min": -61.0,
+          "rssi_max": -55.0,
+          "cpu_values": [
+            80
+          ],
+          "boot_counts": [
+            0
+          ]
+        }
+      },
+      {
+        "stage_index": 4,
+        "stage_name": "Both ways \u00b7 1 each",
+        "started_utc": "2026-10-24T19:05:05.307Z",
+        "ended_utc": "2026-10-24T19:05:30.313Z",
+        "duration_s": 25.006,
+        "reason": "Time limit reached",
+        "request_errors": 0,
+        "down_mbps": 4.838346636807167,
+        "up_completed_mbps": 1.2796928737103095,
+        "up_browser_mbps": 1.478731184515716,
+        "hidden_samples": 0,
+        "outcomes": {
+          "complete": 12,
+          "cancelled": 2
+        },
+        "pauses": {
+          "down": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          },
+          "up": {
+            "count": 5,
+            "total_s": 14.6,
+            "maximum_s": 3.4
+          }
+        },
+        "down_one_second_max_mbps": 10.291,
+        "up_one_second_max_mbps": 4.9772,
+        "firmware": {
+          "coverage": "complete",
+          "samples": 25,
+          "drop_up": 104,
+          "drop_down": 0,
+          "drop_usb": 0,
+          "wifi_rx": 8594,
+          "usb_tx": 8447,
+          "usb_rx": 12333,
+          "wifi_tx": 12333,
+          "alloc_fail": 0,
+          "joins": 0,
+          "leaves": 0,
+          "tx_drop": 0,
+          "tx_timeout": 0,
+          "retry_n": 66,
+          "recovered": 19,
+          "rx_hold_n": 38,
+          "rx_resume": 38,
+          "usb_session": 0,
+          "min_heap_20ms": 75404.0,
+          "min_largest_block": 55296.0,
+          "max_usb_pending_ms": 3.0,
+          "q_up_hi": 63.0,
+          "q_down_hi": 13.0,
+          "q_up_empty_samples": 13,
+          "rssi_min": -60.0,
+          "rssi_max": -55.0,
+          "cpu_values": [
+            80
+          ],
+          "boot_counts": [
+            0
+          ]
+        }
+      },
+      {
+        "stage_index": 5,
+        "stage_name": "Download \u00b7 4 requests",
+        "started_utc": "2026-10-24T19:05:33.543Z",
+        "ended_utc": "2026-10-24T19:05:58.549Z",
+        "duration_s": 25.005,
+        "reason": "Time limit reached",
+        "request_errors": 0,
+        "down_mbps": 5.706403359328134,
+        "up_completed_mbps": 0.0,
+        "up_browser_mbps": 0.0,
+        "hidden_samples": 0,
+        "outcomes": {
+          "complete": 8,
+          "cancelled": 4
+        },
+        "pauses": {
+          "down": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          },
+          "up": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          }
+        },
+        "down_one_second_max_mbps": 6.2778,
+        "up_one_second_max_mbps": 0,
+        "firmware": {
+          "coverage": "complete",
+          "samples": 25,
+          "drop_up": 0,
+          "drop_down": 0,
+          "drop_usb": 0,
+          "wifi_rx": 6493,
+          "usb_tx": 6493,
+          "usb_rx": 13146,
+          "wifi_tx": 13146,
+          "alloc_fail": 0,
+          "joins": 0,
+          "leaves": 0,
+          "tx_drop": 0,
+          "tx_timeout": 0,
+          "retry_n": 240,
+          "recovered": 52,
+          "rx_hold_n": 35,
+          "rx_resume": 35,
+          "usb_session": 0,
+          "min_heap_20ms": 73948.0,
+          "min_largest_block": 51200.0,
+          "max_usb_pending_ms": 0.0,
+          "q_up_hi": 14.0,
+          "q_down_hi": 15.0,
+          "q_up_empty_samples": 25,
+          "rssi_min": -61.0,
+          "rssi_max": -55.0,
+          "cpu_values": [
+            80
+          ],
+          "boot_counts": [
+            0
+          ]
+        }
+      },
+      {
+        "stage_index": 6,
+        "stage_name": "Upload \u00b7 4 requests",
+        "started_utc": "2026-10-24T19:06:02.897Z",
+        "ended_utc": "2026-10-24T19:06:27.904Z",
+        "duration_s": 25.006,
+        "reason": "Time limit reached",
+        "request_errors": 0,
+        "down_mbps": 0.0,
+        "up_completed_mbps": 4.159001839558506,
+        "up_browser_mbps": 5.317809805646644,
+        "hidden_samples": 0,
+        "outcomes": {
+          "complete": 14,
+          "cancelled": 4
+        },
+        "pauses": {
+          "down": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          },
+          "up": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          }
+        },
+        "down_one_second_max_mbps": 0,
+        "up_one_second_max_mbps": 21.6139,
+        "firmware": {
+          "coverage": "complete",
+          "samples": 25,
+          "drop_up": 122,
+          "drop_down": 0,
+          "drop_usb": 0,
+          "wifi_rx": 11036,
+          "usb_tx": 10854,
+          "usb_rx": 6533,
+          "wifi_tx": 6533,
+          "alloc_fail": 0,
+          "joins": 0,
+          "leaves": 0,
+          "tx_drop": 0,
+          "tx_timeout": 0,
+          "retry_n": 0,
+          "recovered": 0,
+          "rx_hold_n": 0,
+          "rx_resume": 0,
+          "usb_session": 0,
+          "min_heap_20ms": 110644.0,
+          "min_largest_block": 81920.0,
+          "max_usb_pending_ms": 1.0,
+          "q_up_hi": 63.0,
+          "q_down_hi": 0.0,
+          "q_up_empty_samples": 0,
+          "rssi_min": -62.0,
+          "rssi_max": -55.0,
+          "cpu_values": [
+            80
+          ],
+          "boot_counts": [
+            0
+          ]
+        }
+      },
+      {
+        "stage_index": 7,
+        "stage_name": "Both ways \u00b7 4 each",
+        "started_utc": "2026-10-24T19:06:31.367Z",
+        "ended_utc": "2026-10-24T19:06:56.372Z",
+        "duration_s": 25.006,
+        "reason": "Time limit reached",
+        "request_errors": 0,
+        "down_mbps": 4.948524354155003,
+        "up_completed_mbps": 0.6398464368551547,
+        "up_browser_mbps": 1.556884587698952,
+        "hidden_samples": 0,
+        "outcomes": {
+          "complete": 10,
+          "cancelled": 8
+        },
+        "pauses": {
+          "down": {
+            "count": 1,
+            "total_s": 2.7,
+            "maximum_s": 2.7
+          },
+          "up": {
+            "count": 6,
+            "total_s": 20.1,
+            "maximum_s": 6.0
+          }
+        },
+        "down_one_second_max_mbps": 16.9206,
+        "up_one_second_max_mbps": 9.9543,
+        "firmware": {
+          "coverage": "complete",
+          "samples": 25,
+          "drop_up": 204,
+          "drop_down": 0,
+          "drop_usb": 0,
+          "wifi_rx": 8364,
+          "usb_tx": 8139,
+          "usb_rx": 12835,
+          "wifi_tx": 12835,
+          "alloc_fail": 0,
+          "joins": 0,
+          "leaves": 0,
+          "tx_drop": 0,
+          "tx_timeout": 0,
+          "retry_n": 1014,
+          "recovered": 268,
+          "rx_hold_n": 145,
+          "rx_resume": 145,
+          "usb_session": 0,
+          "min_heap_20ms": 73948.0,
+          "min_largest_block": 31744.0,
+          "max_usb_pending_ms": 2.0,
+          "q_up_hi": 63.0,
+          "q_down_hi": 15.0,
+          "q_up_empty_samples": 12,
+          "rssi_min": -63.0,
+          "rssi_max": -55.0,
+          "cpu_values": [
+            80
+          ],
+          "boot_counts": [
+            0
+          ]
+        }
+      },
+      {
+        "stage_index": 8,
+        "stage_name": "Browsing during upload",
+        "started_utc": "2026-10-24T19:07:02.670Z",
+        "ended_utc": "2026-10-24T19:07:27.689Z",
+        "duration_s": 25.019,
+        "reason": "Time limit reached",
+        "request_errors": 0,
+        "down_mbps": 1.5908063471761462,
+        "up_completed_mbps": 3.197569846916344,
+        "up_browser_mbps": 3.396504736400336,
+        "hidden_samples": 0,
+        "outcomes": {
+          "complete": 75,
+          "cancelled": 1
+        },
+        "pauses": {
+          "down": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          },
+          "up": {
+            "count": 2,
+            "total_s": 4.6,
+            "maximum_s": 2.4
+          }
+        },
+        "down_one_second_max_mbps": 4.869,
+        "up_one_second_max_mbps": 7.0672,
+        "firmware": {
+          "coverage": "complete",
+          "samples": 25,
+          "drop_up": 65,
+          "drop_down": 0,
+          "drop_usb": 0,
+          "wifi_rx": 9922,
+          "usb_tx": 9815,
+          "usb_rx": 8124,
+          "wifi_tx": 8124,
+          "alloc_fail": 0,
+          "joins": 0,
+          "leaves": 0,
+          "tx_drop": 0,
+          "tx_timeout": 0,
+          "retry_n": 144,
+          "recovered": 34,
+          "rx_hold_n": 36,
+          "rx_resume": 36,
+          "usb_session": 0,
+          "min_heap_20ms": 73948.0,
+          "min_largest_block": 65536.0,
+          "max_usb_pending_ms": 1.0,
+          "q_up_hi": 63.0,
+          "q_down_hi": 15.0,
+          "q_up_empty_samples": 6,
+          "rssi_min": -58.0,
+          "rssi_max": -55.0,
+          "cpu_values": [
+            80
+          ],
+          "boot_counts": [
+            0
+          ]
+        }
+      }
+    ],
+    "firmware": {
+      "coverage": "complete",
+      "samples": 234,
+      "drop_up": 533,
+      "drop_down": 0,
+      "drop_usb": 0,
+      "wifi_rx": 70469,
+      "usb_tx": 69886,
+      "usb_rx": 82833,
+      "wifi_tx": 82824,
+      "alloc_fail": 0,
+      "joins": 0,
+      "leaves": 0,
+      "tx_drop": 9,
+      "tx_timeout": 9,
+      "retry_n": 3545,
+      "recovered": 775,
+      "rx_hold_n": 484,
+      "rx_resume": 484,
+      "usb_session": 0,
+      "min_heap_20ms": 73608.0,
+      "min_largest_block": 31744.0,
+      "max_usb_pending_ms": 3.0,
+      "q_up_hi": 63.0,
+      "q_down_hi": 15.0,
+      "q_up_empty_samples": 133,
+      "rssi_min": -63.0,
+      "rssi_max": -51.0,
+      "cpu_values": [
+        80
+      ],
+      "boot_counts": [
+        0
+      ]
+    },
+    "total_pause_events": {
+      "down": 1,
+      "up": 13
+    },
+    "total_pause_seconds": {
+      "down": 2.7,
+      "up": 39.3
+    }
+  },
+  {
+    "run_id": "mvms9mdx",
+    "started_utc": "2026-10-24T19:19:56.566Z",
+    "ended_utc": "2026-10-24T19:23:50.851Z",
+    "completed_stages": 8,
+    "reason": "Suite complete",
+    "file": "connection-lab-mvms9mdx-120cm1.json",
+    "actual_distance_cm": 180,
+    "clock_correlation": [],
+    "offset_seconds": 0,
+    "stages": [
+      {
+        "stage_index": 1,
+        "stage_name": "Browsing",
+        "started_utc": "2026-10-24T19:20:01.769Z",
+        "ended_utc": "2026-10-24T19:20:26.776Z",
+        "duration_s": 25.009,
+        "reason": "Time limit reached",
+        "request_errors": 0,
+        "down_mbps": 1.5914424407213403,
+        "up_completed_mbps": 0.0,
+        "up_browser_mbps": 0.0,
+        "hidden_samples": 0,
+        "outcomes": {
+          "complete": 64
+        },
+        "pauses": {
+          "down": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          },
+          "up": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          }
+        },
+        "down_one_second_max_mbps": 4.975,
+        "up_one_second_max_mbps": 0,
+        "firmware": {
+          "coverage": "missing"
+        }
+      },
+      {
+        "stage_index": 2,
+        "stage_name": "Download \u00b7 1 request",
+        "started_utc": "2026-10-24T19:20:30.016Z",
+        "ended_utc": "2026-10-24T19:20:55.022Z",
+        "duration_s": 25.006,
+        "reason": "Time limit reached",
+        "request_errors": 0,
+        "down_mbps": 5.901955690634248,
+        "up_completed_mbps": 0.0,
+        "up_browser_mbps": 0.0,
+        "hidden_samples": 0,
+        "outcomes": {
+          "complete": 9,
+          "cancelled": 1
+        },
+        "pauses": {
+          "down": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          },
+          "up": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          }
+        },
+        "down_one_second_max_mbps": 6.768,
+        "up_one_second_max_mbps": 0,
+        "firmware": {
+          "coverage": "missing"
+        }
+      },
+      {
+        "stage_index": 3,
+        "stage_name": "Upload \u00b7 1 request",
+        "started_utc": "2026-10-24T19:20:58.340Z",
+        "ended_utc": "2026-10-24T19:21:23.375Z",
+        "duration_s": 25.034,
+        "reason": "Time limit reached",
+        "request_errors": 0,
+        "down_mbps": 0.0,
+        "up_completed_mbps": 4.79348086602221,
+        "up_browser_mbps": 5.060361428457298,
+        "hidden_samples": 0,
+        "outcomes": {
+          "complete": 16,
+          "cancelled": 1
+        },
+        "pauses": {
+          "down": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          },
+          "up": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          }
+        },
+        "down_one_second_max_mbps": 0,
+        "up_one_second_max_mbps": 8,
+        "firmware": {
+          "coverage": "missing"
+        }
+      },
+      {
+        "stage_index": 4,
+        "stage_name": "Both ways \u00b7 1 each",
+        "started_utc": "2026-10-24T19:21:26.941Z",
+        "ended_utc": "2026-10-24T19:21:51.946Z",
+        "duration_s": 25.006,
+        "reason": "Time limit reached",
+        "request_errors": 0,
+        "down_mbps": 5.085872830520675,
+        "up_completed_mbps": 1.2796928737103095,
+        "up_browser_mbps": 1.5996160921378868,
+        "hidden_samples": 0,
+        "outcomes": {
+          "complete": 12,
+          "cancelled": 2
+        },
+        "pauses": {
+          "down": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          },
+          "up": {
+            "count": 4,
+            "total_s": 15.2,
+            "maximum_s": 5.5
+          }
+        },
+        "down_one_second_max_mbps": 11.7326,
+        "up_one_second_max_mbps": 7.874,
+        "firmware": {
+          "coverage": "missing"
+        }
+      },
+      {
+        "stage_index": 5,
+        "stage_name": "Download \u00b7 4 requests",
+        "started_utc": "2026-10-24T19:21:55.170Z",
+        "ended_utc": "2026-10-24T19:22:20.175Z",
+        "duration_s": 25.004,
+        "reason": "Time limit reached",
+        "request_errors": 0,
+        "down_mbps": 6.394700047992321,
+        "up_completed_mbps": 0.0,
+        "up_browser_mbps": 0.0,
+        "hidden_samples": 0,
+        "outcomes": {
+          "complete": 9,
+          "cancelled": 4
+        },
+        "pauses": {
+          "down": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          },
+          "up": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          }
+        },
+        "down_one_second_max_mbps": 13.478,
+        "up_one_second_max_mbps": 0,
+        "firmware": {
+          "coverage": "missing"
+        }
+      },
+      {
+        "stage_index": 6,
+        "stage_name": "Upload \u00b7 4 requests",
+        "started_utc": "2026-10-24T19:22:24.414Z",
+        "ended_utc": "2026-10-24T19:22:49.417Z",
+        "duration_s": 25.004,
+        "reason": "Time limit reached",
+        "request_errors": 0,
+        "down_mbps": 0.0,
+        "up_completed_mbps": 4.479283314669653,
+        "up_browser_mbps": 5.58543593025116,
+        "hidden_samples": 0,
+        "outcomes": {
+          "complete": 15,
+          "cancelled": 4
+        },
+        "pauses": {
+          "down": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          },
+          "up": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          }
+        },
+        "down_one_second_max_mbps": 0,
+        "up_one_second_max_mbps": 16.9777,
+        "firmware": {
+          "coverage": "missing"
+        }
+      },
+      {
+        "stage_index": 7,
+        "stage_name": "Both ways \u00b7 4 each",
+        "started_utc": "2026-10-24T19:22:52.721Z",
+        "ended_utc": "2026-10-24T19:23:17.738Z",
+        "duration_s": 25.017,
+        "reason": "Time limit reached",
+        "request_errors": 0,
+        "down_mbps": 5.861394731582524,
+        "up_completed_mbps": 0.31978254786745014,
+        "up_browser_mbps": 1.236417476116241,
+        "hidden_samples": 0,
+        "outcomes": {
+          "complete": 10,
+          "cancelled": 8
+        },
+        "pauses": {
+          "down": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          },
+          "up": {
+            "count": 5,
+            "total_s": 22.8,
+            "maximum_s": 7.2
+          }
+        },
+        "down_one_second_max_mbps": 11.3878,
+        "up_one_second_max_mbps": 9.43,
+        "firmware": {
+          "coverage": "missing"
+        }
+      },
+      {
+        "stage_index": 8,
+        "stage_name": "Browsing during upload",
+        "started_utc": "2026-10-24T19:23:25.270Z",
+        "ended_utc": "2026-10-24T19:23:50.275Z",
+        "duration_s": 25.006,
+        "reason": "Time limit reached",
+        "request_errors": 0,
+        "down_mbps": 1.591633367991682,
+        "up_completed_mbps": 3.1992321842757736,
+        "up_browser_mbps": 3.519155402703351,
+        "hidden_samples": 0,
+        "outcomes": {
+          "complete": 75,
+          "cancelled": 1
+        },
+        "pauses": {
+          "down": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          },
+          "up": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          }
+        },
+        "down_one_second_max_mbps": 4.8823,
+        "up_one_second_max_mbps": 8,
+        "firmware": {
+          "coverage": "missing"
+        }
+      }
+    ],
+    "firmware": {
+      "coverage": "missing"
+    },
+    "total_pause_events": {
+      "down": 0,
+      "up": 9
+    },
+    "total_pause_seconds": {
+      "down": 0,
+      "up": 38.0
+    }
+  },
+  {
+    "run_id": "mvmsn3o4",
+    "started_utc": "2026-10-24T19:30:25.492Z",
+    "ended_utc": "2026-10-24T19:34:15.330Z",
+    "completed_stages": 8,
+    "reason": "Suite complete",
+    "file": "connection-lab-mvmsn3o4-1202cm.json",
+    "actual_distance_cm": 180,
+    "clock_correlation": [],
+    "offset_seconds": 0,
+    "stages": [
+      {
+        "stage_index": 1,
+        "stage_name": "Browsing",
+        "started_utc": "2026-10-24T19:30:30.800Z",
+        "ended_utc": "2026-10-24T19:30:55.806Z",
+        "duration_s": 25.006,
+        "reason": "Time limit reached",
+        "request_errors": 0,
+        "down_mbps": 1.2473975845797007,
+        "up_completed_mbps": 0.0,
+        "up_browser_mbps": 0.0,
+        "hidden_samples": 0,
+        "outcomes": {
+          "complete": 49,
+          "cancelled": 4
+        },
+        "pauses": {
+          "down": {
+            "count": 1,
+            "total_s": 5.0,
+            "maximum_s": 5.0
+          },
+          "up": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          }
+        },
+        "down_one_second_max_mbps": 4.9503,
+        "up_one_second_max_mbps": 0,
+        "firmware": {
+          "coverage": "missing"
+        }
+      },
+      {
+        "stage_index": 2,
+        "stage_name": "Download \u00b7 1 request",
+        "started_utc": "2026-10-24T19:30:58.975Z",
+        "ended_utc": "2026-10-24T19:31:23.984Z",
+        "duration_s": 25.01,
+        "reason": "Time limit reached",
+        "request_errors": 0,
+        "down_mbps": 4.46449100359856,
+        "up_completed_mbps": 0.0,
+        "up_browser_mbps": 0.0,
+        "hidden_samples": 0,
+        "outcomes": {
+          "complete": 6,
+          "cancelled": 1
+        },
+        "pauses": {
+          "down": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          },
+          "up": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          }
+        },
+        "down_one_second_max_mbps": 6.4618,
+        "up_one_second_max_mbps": 0,
+        "firmware": {
+          "coverage": "missing"
+        }
+      },
+      {
+        "stage_index": 3,
+        "stage_name": "Upload \u00b7 1 request",
+        "started_utc": "2026-10-24T19:31:27.353Z",
+        "ended_utc": "2026-10-24T19:31:52.358Z",
+        "duration_s": 25.006,
+        "reason": "Time limit reached",
+        "request_errors": 0,
+        "down_mbps": 0.0,
+        "up_completed_mbps": 3.1992321842757736,
+        "up_browser_mbps": 3.519155402703351,
+        "hidden_samples": 0,
+        "outcomes": {
+          "complete": 11,
+          "cancelled": 1
+        },
+        "pauses": {
+          "down": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          },
+          "up": {
+            "count": 1,
+            "total_s": 2.5,
+            "maximum_s": 2.5
+          }
+        },
+        "down_one_second_max_mbps": 0,
+        "up_one_second_max_mbps": 8,
+        "firmware": {
+          "coverage": "missing"
+        }
+      },
+      {
+        "stage_index": 4,
+        "stage_name": "Both ways \u00b7 1 each",
+        "started_utc": "2026-10-24T19:31:55.896Z",
+        "ended_utc": "2026-10-24T19:32:20.902Z",
+        "duration_s": 25.005,
+        "reason": "Time limit reached",
+        "request_errors": 0,
+        "down_mbps": 2.0352905418916216,
+        "up_completed_mbps": 1.919616076784643,
+        "up_browser_mbps": 2.1186623475304938,
+        "hidden_samples": 0,
+        "outcomes": {
+          "complete": 10,
+          "cancelled": 2
+        },
+        "pauses": {
+          "down": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          },
+          "up": {
+            "count": 2,
+            "total_s": 5.1,
+            "maximum_s": 3.1
+          }
+        },
+        "down_one_second_max_mbps": 3.8854,
+        "up_one_second_max_mbps": 5.828,
+        "firmware": {
+          "coverage": "missing"
+        }
+      },
+      {
+        "stage_index": 5,
+        "stage_name": "Download \u00b7 4 requests",
+        "started_utc": "2026-10-24T19:32:24.018Z",
+        "ended_utc": "2026-10-24T19:32:49.037Z",
+        "duration_s": 25.019,
+        "reason": "Time limit reached",
+        "request_errors": 0,
+        "down_mbps": 4.428773012510493,
+        "up_completed_mbps": 0.0,
+        "up_browser_mbps": 0.0,
+        "hidden_samples": 0,
+        "outcomes": {
+          "complete": 5,
+          "cancelled": 4
+        },
+        "pauses": {
+          "down": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          },
+          "up": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          }
+        },
+        "down_one_second_max_mbps": 6.7181,
+        "up_one_second_max_mbps": 0,
+        "firmware": {
+          "coverage": "missing"
+        }
+      },
+      {
+        "stage_index": 6,
+        "stage_name": "Upload \u00b7 4 requests",
+        "started_utc": "2026-10-24T19:32:52.340Z",
+        "ended_utc": "2026-10-24T19:33:17.344Z",
+        "duration_s": 25.005,
+        "reason": "Time limit reached",
+        "request_errors": 0,
+        "down_mbps": 0.0,
+        "up_completed_mbps": 2.8794241151769646,
+        "up_browser_mbps": 4.111664067186563,
+        "hidden_samples": 0,
+        "outcomes": {
+          "complete": 10,
+          "cancelled": 4
+        },
+        "pauses": {
+          "down": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          },
+          "up": {
+            "count": 1,
+            "total_s": 2.5,
+            "maximum_s": 2.5
+          }
+        },
+        "down_one_second_max_mbps": 0,
+        "up_one_second_max_mbps": 15.0025,
+        "firmware": {
+          "coverage": "missing"
+        }
+      },
+      {
+        "stage_index": 7,
+        "stage_name": "Both ways \u00b7 4 each",
+        "started_utc": "2026-10-24T19:33:20.641Z",
+        "ended_utc": "2026-10-24T19:33:45.648Z",
+        "duration_s": 25.006,
+        "reason": "Time limit reached",
+        "request_errors": 0,
+        "down_mbps": 2.3198985843397586,
+        "up_completed_mbps": 0.9597696552827322,
+        "up_browser_mbps": 2.081231064544509,
+        "hidden_samples": 0,
+        "outcomes": {
+          "complete": 4,
+          "cancelled": 8
+        },
+        "pauses": {
+          "down": {
+            "count": 3,
+            "total_s": 8.4,
+            "maximum_s": 3.5
+          },
+          "up": {
+            "count": 5,
+            "total_s": 18.0,
+            "maximum_s": 6.1
+          }
+        },
+        "down_one_second_max_mbps": 5.0925,
+        "up_one_second_max_mbps": 19.7899,
+        "firmware": {
+          "coverage": "missing"
+        }
+      },
+      {
+        "stage_index": 8,
+        "stage_name": "Browsing during upload",
+        "started_utc": "2026-10-24T19:33:49.057Z",
+        "ended_utc": "2026-10-24T19:34:14.062Z",
+        "duration_s": 25.005,
+        "reason": "Time limit reached",
+        "request_errors": 0,
+        "down_mbps": 0.9948106378724256,
+        "up_completed_mbps": 2.8794241151769646,
+        "up_browser_mbps": 3.1518560287942416,
+        "hidden_samples": 0,
+        "outcomes": {
+          "complete": 50,
+          "cancelled": 1
+        },
+        "pauses": {
+          "down": {
+            "count": 0,
+            "total_s": 0,
+            "maximum_s": 0
+          },
+          "up": {
+            "count": 2,
+            "total_s": 5.4,
+            "maximum_s": 3.3
+          }
+        },
+        "down_one_second_max_mbps": 3.728,
+        "up_one_second_max_mbps": 8.2173,
+        "firmware": {
+          "coverage": "missing"
+        }
+      }
+    ],
+    "firmware": {
+      "coverage": "missing"
+    },
+    "total_pause_events": {
+      "down": 4,
+      "up": 11
+    },
+    "total_pause_seconds": {
+      "down": 13.4,
+      "up": 33.5
+    }
+  }
+]

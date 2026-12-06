@@ -1,0 +1,280 @@
+{
+  "run_id": "mvm7l5zn",
+  "start_phone_utc": "2026-10-24T09:41:08.544Z",
+  "end_phone_utc": "2026-10-24T09:44:08.565Z",
+  "duration_s": 180.021,
+  "streams_per_direction": 4,
+  "rate_mbps": {
+    "download_payload": 4.788769221368619,
+    "upload_browser": 1.4700251192916385,
+    "upload_confirmed": 1.1554207564673011
+  },
+  "pauses": {
+    "up": {
+      "count": 28,
+      "sum_full_gap_s_approx": 123.2,
+      "median_gap_s": 4.05,
+      "maximum_gap_s": 15.6,
+      "gap_fraction_approx": 0.6843646019075553,
+      "events": [
+        {
+          "end_elapsed_s": 9.865,
+          "gap_s": 2.5,
+          "utc": "2026-10-24T09:41:18.408Z"
+        },
+        {
+          "end_elapsed_s": 21.746,
+          "gap_s": 2.4,
+          "utc": "2026-10-24T09:41:30.290Z"
+        },
+        {
+          "end_elapsed_s": 26.405,
+          "gap_s": 4.7,
+          "utc": "2026-10-24T09:41:34.949Z"
+        },
+        {
+          "end_elapsed_s": 46.694,
+          "gap_s": 2.5,
+          "utc": "2026-10-24T09:41:55.237Z"
+        },
+        {
+          "end_elapsed_s": 59.302,
+          "gap_s": 5.2,
+          "utc": "2026-10-24T09:42:07.847Z"
+        },
+        {
+          "end_elapsed_s": 62.45,
+          "gap_s": 2.5,
+          "utc": "2026-10-24T09:42:10.995Z"
+        },
+        {
+          "end_elapsed_s": 71.994,
+          "gap_s": 5.7,
+          "utc": "2026-10-24T09:42:20.538Z"
+        },
+        {
+          "end_elapsed_s": 74.992,
+          "gap_s": 3.0,
+          "utc": "2026-10-24T09:42:23.535Z"
+        },
+        {
+          "end_elapsed_s": 80.412,
+          "gap_s": 2.2,
+          "utc": "2026-10-24T09:42:28.956Z"
+        },
+        {
+          "end_elapsed_s": 84.706,
+          "gap_s": 4.3,
+          "utc": "2026-10-24T09:42:33.250Z"
+        },
+        {
+          "end_elapsed_s": 86.899,
+          "gap_s": 2.2,
+          "utc": "2026-10-24T09:42:35.443Z"
+        },
+        {
+          "end_elapsed_s": 95.613,
+          "gap_s": 8.7,
+          "utc": "2026-10-24T09:42:44.156Z"
+        },
+        {
+          "end_elapsed_s": 100.019,
+          "gap_s": 4.2,
+          "utc": "2026-10-24T09:42:48.563Z"
+        },
+        {
+          "end_elapsed_s": 102.474,
+          "gap_s": 2.5,
+          "utc": "2026-10-24T09:42:51.018Z"
+        },
+        {
+          "end_elapsed_s": 105.978,
+          "gap_s": 3.5,
+          "utc": "2026-10-24T09:42:54.521Z"
+        },
+        {
+          "end_elapsed_s": 108.91,
+          "gap_s": 2.9,
+          "utc": "2026-10-24T09:42:57.453Z"
+        },
+        {
+          "end_elapsed_s": 112.573,
+          "gap_s": 2.6,
+          "utc": "2026-10-24T09:43:01.116Z"
+        },
+        {
+          "end_elapsed_s": 114.851,
+          "gap_s": 2.3,
+          "utc": "2026-10-24T09:43:03.395Z"
+        },
+        {
+          "end_elapsed_s": 119.108,
+          "gap_s": 4.3,
+          "utc": "2026-10-24T09:43:07.652Z"
+        },
+        {
+          "end_elapsed_s": 124.426,
+          "gap_s": 5.3,
+          "utc": "2026-10-24T09:43:12.969Z"
+        },
+        {
+          "end_elapsed_s": 140.009,
+          "gap_s": 15.6,
+          "utc": "2026-10-24T09:43:28.552Z"
+        },
+        {
+          "end_elapsed_s": 148.428,
+          "gap_s": 6.0,
+          "utc": "2026-10-24T09:43:36.972Z"
+        },
+        {
+          "end_elapsed_s": 156.053,
+          "gap_s": 5.6,
+          "utc": "2026-10-24T09:43:44.597Z"
+        },
+        {
+          "end_elapsed_s": 162.235,
+          "gap_s": 5.1,
+          "utc": "2026-10-24T09:43:50.778Z"
+        },
+        {
+          "end_elapsed_s": 168.182,
+          "gap_s": 5.6,
+          "utc": "2026-10-24T09:43:56.726Z"
+        },
+        {
+          "end_elapsed_s": 170.625,
+          "gap_s": 2.4,
+          "utc": "2026-10-24T09:43:59.168Z"
+        },
+        {
+          "end_elapsed_s": 176.154,
+          "gap_s": 5.5,
+          "utc": "2026-10-24T09:44:04.697Z"
+        },
+        {
+          "end_elapsed_s": 180.026,
+          "gap_s": 3.9,
+          "utc": "2026-10-24T09:44:08.570Z"
+        }
+      ]
+    },
+    "down": {
+      "count": 5,
+      "sum_full_gap_s_approx": 12.9,
+      "median_gap_s": 2.6,
+      "maximum_gap_s": 2.9,
+      "gap_fraction_approx": 0.07165830653090474,
+      "events": [
+        {
+          "end_elapsed_s": 78.691,
+          "gap_s": 2.6,
+          "utc": "2026-10-24T09:42:27.235Z"
+        },
+        {
+          "end_elapsed_s": 99.482,
+          "gap_s": 2.9,
+          "utc": "2026-10-24T09:42:48.026Z"
+        },
+        {
+          "end_elapsed_s": 109.255,
+          "gap_s": 2.6,
+          "utc": "2026-10-24T09:42:57.798Z"
+        },
+        {
+          "end_elapsed_s": 119.203,
+          "gap_s": 2.2,
+          "utc": "2026-10-24T09:43:07.747Z"
+        },
+        {
+          "end_elapsed_s": 141.645,
+          "gap_s": 2.6,
+          "utc": "2026-10-24T09:43:30.189Z"
+        }
+      ]
+    }
+  },
+  "requests": {
+    "down": {
+      "outcomes": {
+        "complete": 53,
+        "cancelled": 4
+      },
+      "complete_median_s": 13.635,
+      "complete_maximum_s": 17.144,
+      "timeouts": []
+    },
+    "up": {
+      "outcomes": {
+        "complete": 26,
+        "45-second request timeout": 4,
+        "cancelled": 4
+      },
+      "complete_median_s": 13.4925,
+      "complete_maximum_s": 36.038,
+      "timeouts": [
+        {
+          "direction": "up",
+          "kind": "sustained",
+          "start_utc": "2026-10-24T09:41:52.669Z",
+          "expected_bytes": 1000000,
+          "received_or_sent_bytes": 1000000,
+          "status": 0,
+          "duration_ms": 45024,
+          "outcome": "45-second request timeout"
+        },
+        {
+          "direction": "up",
+          "kind": "sustained",
+          "start_utc": "2026-10-24T09:42:10.923Z",
+          "expected_bytes": 1000000,
+          "received_or_sent_bytes": 1000000,
+          "status": 0,
+          "duration_ms": 45085,
+          "outcome": "45-second request timeout"
+        },
+        {
+          "direction": "up",
+          "kind": "sustained",
+          "start_utc": "2026-10-24T09:42:38.710Z",
+          "expected_bytes": 1000000,
+          "received_or_sent_bytes": 1000000,
+          "status": 0,
+          "duration_ms": 45013,
+          "outcome": "45-second request timeout"
+        },
+        {
+          "direction": "up",
+          "kind": "sustained",
+          "start_utc": "2026-10-24T09:42:48.502Z",
+          "expected_bytes": 1000000,
+          "received_or_sent_bytes": 835136,
+          "status": 0,
+          "duration_ms": 45015,
+          "outcome": "45-second request timeout"
+        }
+      ]
+    }
+  },
+  "minutes": [
+    {
+      "from_s": 0,
+      "to_s": 60.295,
+      "down_mbps": 4.146697006385272,
+      "up_mbps": 2.6860320756281615
+    },
+    {
+      "from_s": 60.295,
+      "to_s": 119.52,
+      "down_mbps": 4.920378218657662,
+      "up_mbps": 0.9787434360489659
+    },
+    {
+      "from_s": 119.52,
+      "to_s": 180.021,
+      "down_mbps": 5.299821953356143,
+      "up_mbps": 0.7390788251433862
+    }
+  ],
+  "hidden_samples": 0
+}

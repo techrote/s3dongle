@@ -1,0 +1,40 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261024033913
+Username: DESKTOP-JF530LS\_
+RunAs User: DESKTOP-JF530LS\_
+Configuration Name: 
+Machine: DESKTOP-JF530LS (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\s3dongle\AP\tools\run-sharing-admin.ps1
+Process ID: 35856
+PSVersion: 5.1.26100.9711
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9711
+BuildVersion: 10.0.26100.9711
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\s3dongle\AP\tools\..\evidence\sharing.log
+Sharing Ethernet through Ethernet 3.
+
+
+IPAddress         : 192.168.137.1
+InterfaceIndex    : 27
+InterfaceAlias    : Ethernet 3
+AddressFamily     : IPv4
+Type              : Unicast
+PrefixLength      : 24
+PrefixOrigin      : Manual
+SuffixOrigin      : Manual
+AddressState      : Preferred
+ValidLifetime     : Infinite ([TimeSpan]::MaxValue)
+PreferredLifetime : Infinite ([TimeSpan]::MaxValue)
+SkipAsSource      : False
+PolicyStore       : ActiveStore
+
+**********************
+Windows PowerShell transcript end
+End time: 20261024033915
+**********************

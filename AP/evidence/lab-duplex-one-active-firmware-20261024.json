@@ -1,0 +1,40 @@
+{
+  "requested_start_utc": "2026-10-24T10:07:34+00:00",
+  "last_sample_utc": "2026-10-24T10:10:35.933557+00:00",
+  "main_samples": 182,
+  "deltas": {
+    "up_bytes": 32190845,
+    "down_bytes": 114108938,
+    "wifi_rx": 58701,
+    "wifi_tx": 88185,
+    "drop_up": 105,
+    "drop_down": 0,
+    "drop_usb": 0,
+    "wifi_err": 614
+  },
+  "flow_deltas": {
+    "retry_n": 614,
+    "recovered": 57,
+    "tx_drop": 4,
+    "tx_timeout": 4,
+    "tx_cancel": 0,
+    "rx_hold_n": 53,
+    "rx_resume": 53,
+    "rx_cancel": 0,
+    "usb_session": 0
+  },
+  "peak_temperature_c": 70.9,
+  "minimum_sampled_heap_b": 80088.0,
+  "minimum_20ms_heap_b": 80088.0,
+  "minimum_largest_block_b": 38912.0,
+  "allocator_failures": 0,
+  "maximum_sampled_usb_pending_ms": 2.0,
+  "maximum_reported_queue_up": 64.0,
+  "maximum_reported_queue_down": 15.0,
+  "station_joins": 0,
+  "station_leaves": 0,
+  "cpu_mhz_values": [
+    80
+  ],
+  "notes": "wifi_err/retry_n count failed API attempts; recovered counts frames eventually accepted; tx_drop counts actual Wi-Fi TX discarded frames. drop_down excludes tx_drop. Queue and memory peaks use firmware sampling, not continuous tracing. Byte counts are bridge payload counters, not app goodput."
+}

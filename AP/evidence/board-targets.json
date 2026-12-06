@@ -1,0 +1,35 @@
+{
+  "updated_utc": "2026-10-24T08:21:31.488406+00:00",
+  "production": {
+    "mac": "1c:29:04:be:83:60",
+    "cdc_port": "COM14",
+    "rom_port": "COM15",
+    "ssid": "S3-Ethernet",
+    "adapter": "Ethernet 3",
+    "monitor": "http://127.0.0.1:8766/",
+    "protected": true,
+    "flash_authorized": false,
+    "connected": false,
+    "internet_sharing": false
+  },
+  "lab": {
+    "ssid": "S3-Ethernet-Lab",
+    "mac": "1c:29:04:be:d4:f4",
+    "rom_port": "COM16",
+    "usb_serial": "S3LAB1C2904BED4F4",
+    "credentials_header": "C:/s3dongle/AP/private/lab_credentials.h",
+    "cdc_port": "COM17",
+    "adapter": "Ethernet 4",
+    "monitor": "http://127.0.0.1:8767/",
+    "image_sha256": "B6B756B05808175C2412BDF880A727A839763F60CCE5C810E52CFD5EAEDC6005",
+    "internet_sharing": true,
+    "passphrase_format": "six lowercase words separated by single spaces"
+  },
+  "future_flash_target": "Lab only; COM16 plus MAC verification required",
+  "sharing": {
+    "upstream": "Ethernet",
+    "downstream": "Ethernet 4",
+    "gateway": "192.168.137.1",
+    "user_authorized_switch_after_unplug": true
+  }
+}

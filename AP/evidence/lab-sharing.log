@@ -1,0 +1,25 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261024091609
+Username: DESKTOP-JF530LS\_
+RunAs User: DESKTOP-JF530LS\_
+Configuration Name: 
+Machine: DESKTOP-JF530LS (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\s3dongle\AP\tools\enable-lab-sharing.ps1
+Process ID: 6124
+PSVersion: 5.1.26100.9711
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9711
+BuildVersion: 10.0.26100.9711
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\s3dongle\AP\evidence\lab-sharing.log
+Clearing saved private role on unplugged Ethernet 3 {C5DE334E-D32A-4ABF-9DAF-230A964256C2}
+Verified Ethernet -> Ethernet 4 (S3LAB1C2904BED4F4), gateway 192.168.137.1
+**********************
+Windows PowerShell transcript end
+End time: 20261024091616
+**********************

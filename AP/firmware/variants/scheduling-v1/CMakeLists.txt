@@ -1,0 +1,8 @@
+idf_component_register(SRCS "main.c" "metrics.c" INCLUDE_DIRS "." REQUIRES tinyusb_dongle nvs_flash esp_wifi esp_event esp_timer esp_driver_tsens esp_pm)
+set(S3_UPSTREAM_BUFFERS 64 CACHE STRING "Fixed upstream frame count")
+set(S3_DOWNSTREAM_BUFFERS 16 CACHE STRING "Fixed downstream frame count")
+set(S3_USB_IDLE_CREDIT 1 CACHE STRING "Skip redundant yield only after core 1 idle actually ran")
+if(NOT S3_UPSTREAM_BUFFERS MATCHES "^(32|64|96|128)$" OR NOT S3_DOWNSTREAM_BUFFERS MATCHES "^(8|16)$" OR NOT S3_USB_IDLE_CREDIT MATCHES "^[01]$")
+    message(FATAL_ERROR "Unsupported bridge buffer/scheduling profile")
+endif()
+target_compile_definitions(${COMPONENT_LIB} PRIVATE UPSTREAM_FRAME_COUNT=${S3_UPSTREAM_BUFFERS} DOWNSTREAM_FRAME_COUNT=${S3_DOWNSTREAM_BUFFERS} USB_IDLE_CREDIT=${S3_USB_IDLE_CREDIT})

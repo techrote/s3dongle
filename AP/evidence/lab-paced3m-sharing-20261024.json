@@ -1,0 +1,12 @@
+[
+    {
+        "Name":  "Ethernet",
+        "Enabled":  true,
+        "Type":  0
+    },
+    {
+        "Name":  "Ethernet 4",
+        "Enabled":  true,
+        "Type":  1
+    }
+]

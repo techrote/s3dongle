@@ -1,0 +1,342 @@
+[
+  {
+    "stage": 1,
+    "name": "Browsing",
+    "captured_packets": 20,
+    "download_flow_ack_observations": [],
+    "drop_up_first_5s": 0,
+    "drop_up_bursts": []
+  },
+  {
+    "stage": 2,
+    "name": "Download \u00b7 1 request",
+    "captured_packets": 69,
+    "download_flow_ack_observations": [],
+    "drop_up_first_5s": 0,
+    "drop_up_bursts": []
+  },
+  {
+    "stage": 3,
+    "name": "Upload \u00b7 1 request",
+    "captured_packets": 7546,
+    "download_flow_ack_observations": [],
+    "drop_up_first_5s": 205,
+    "drop_up_bursts": [
+      {
+        "at_s": 3.94,
+        "drops": 84
+      },
+      {
+        "at_s": 4.94,
+        "drops": 121
+      },
+      {
+        "at_s": 5.95,
+        "drops": 55
+      },
+      {
+        "at_s": 6.94,
+        "drops": 8
+      },
+      {
+        "at_s": 7.94,
+        "drops": 6
+      },
+      {
+        "at_s": 8.94,
+        "drops": 2
+      },
+      {
+        "at_s": 22.94,
+        "drops": 2
+      },
+      {
+        "at_s": 23.94,
+        "drops": 1
+      },
+      {
+        "at_s": 31.94,
+        "drops": 1
+      },
+      {
+        "at_s": 46.94,
+        "drops": 3
+      },
+      {
+        "at_s": 54.94,
+        "drops": 1
+      }
+    ]
+  },
+  {
+    "stage": 4,
+    "name": "Both ways \u00b7 1 each",
+    "captured_packets": 2,
+    "download_flow_ack_observations": [],
+    "drop_up_first_5s": 0,
+    "drop_up_bursts": [
+      {
+        "at_s": 9.43,
+        "drops": 14
+      },
+      {
+        "at_s": 10.43,
+        "drops": 26
+      },
+      {
+        "at_s": 33.43,
+        "drops": 2
+      },
+      {
+        "at_s": 45.43,
+        "drops": 24
+      }
+    ]
+  },
+  {
+    "stage": 5,
+    "name": "Download \u00b7 4 requests",
+    "captured_packets": 76,
+    "download_flow_ack_observations": [],
+    "drop_up_first_5s": 0,
+    "drop_up_bursts": []
+  },
+  {
+    "stage": 6,
+    "name": "Upload \u00b7 4 requests",
+    "captured_packets": 1939,
+    "download_flow_ack_observations": [],
+    "drop_up_first_5s": 230,
+    "drop_up_bursts": [
+      {
+        "at_s": 3.83,
+        "drops": 83
+      },
+      {
+        "at_s": 4.83,
+        "drops": 147
+      },
+      {
+        "at_s": 5.83,
+        "drops": 133
+      },
+      {
+        "at_s": 6.83,
+        "drops": 100
+      },
+      {
+        "at_s": 9.83,
+        "drops": 42
+      },
+      {
+        "at_s": 10.83,
+        "drops": 5
+      },
+      {
+        "at_s": 12.83,
+        "drops": 2
+      },
+      {
+        "at_s": 14.83,
+        "drops": 3
+      },
+      {
+        "at_s": 15.83,
+        "drops": 5
+      },
+      {
+        "at_s": 18.83,
+        "drops": 1
+      },
+      {
+        "at_s": 19.83,
+        "drops": 2
+      },
+      {
+        "at_s": 20.83,
+        "drops": 5
+      },
+      {
+        "at_s": 24.83,
+        "drops": 3
+      },
+      {
+        "at_s": 27.83,
+        "drops": 2
+      },
+      {
+        "at_s": 28.83,
+        "drops": 1
+      },
+      {
+        "at_s": 29.83,
+        "drops": 4
+      },
+      {
+        "at_s": 30.83,
+        "drops": 2
+      },
+      {
+        "at_s": 31.83,
+        "drops": 1
+      },
+      {
+        "at_s": 33.83,
+        "drops": 2
+      },
+      {
+        "at_s": 36.83,
+        "drops": 5
+      },
+      {
+        "at_s": 37.83,
+        "drops": 1
+      },
+      {
+        "at_s": 38.83,
+        "drops": 2
+      },
+      {
+        "at_s": 40.83,
+        "drops": 1
+      },
+      {
+        "at_s": 42.83,
+        "drops": 1
+      },
+      {
+        "at_s": 43.83,
+        "drops": 5
+      },
+      {
+        "at_s": 45.82,
+        "drops": 3
+      },
+      {
+        "at_s": 47.83,
+        "drops": 3
+      },
+      {
+        "at_s": 49.83,
+        "drops": 3
+      },
+      {
+        "at_s": 50.82,
+        "drops": 1
+      },
+      {
+        "at_s": 51.83,
+        "drops": 1
+      },
+      {
+        "at_s": 52.83,
+        "drops": 3
+      },
+      {
+        "at_s": 53.82,
+        "drops": 1
+      },
+      {
+        "at_s": 54.82,
+        "drops": 1
+      },
+      {
+        "at_s": 55.83,
+        "drops": 2
+      },
+      {
+        "at_s": 56.83,
+        "drops": 6
+      },
+      {
+        "at_s": 57.83,
+        "drops": 2
+      },
+      {
+        "at_s": 59.83,
+        "drops": 1
+      }
+    ]
+  },
+  {
+    "stage": 7,
+    "name": "Both ways \u00b7 4 each",
+    "captured_packets": 941,
+    "download_flow_ack_observations": [],
+    "drop_up_first_5s": 0,
+    "drop_up_bursts": [
+      {
+        "at_s": 23.5,
+        "drops": 145
+      },
+      {
+        "at_s": 29.5,
+        "drops": 100
+      },
+      {
+        "at_s": 35.5,
+        "drops": 17
+      },
+      {
+        "at_s": 36.5,
+        "drops": 3
+      }
+    ]
+  },
+  {
+    "stage": 8,
+    "name": "Browsing during upload",
+    "captured_packets": 23213,
+    "download_flow_ack_observations": [
+      {
+        "phone_port": 49066,
+        "observed_down_bytes": 7790580,
+        "ack_ms": {
+          "n": 5647,
+          "median": 702.96,
+          "p95": 1366.42,
+          "maximum": 1504.79
+        }
+      }
+    ],
+    "drop_up_first_5s": 3,
+    "drop_up_bursts": [
+      {
+        "at_s": 1.88,
+        "drops": 1
+      },
+      {
+        "at_s": 2.89,
+        "drops": 2
+      },
+      {
+        "at_s": 6.88,
+        "drops": 5
+      },
+      {
+        "at_s": 7.89,
+        "drops": 10
+      },
+      {
+        "at_s": 9.88,
+        "drops": 95
+      },
+      {
+        "at_s": 10.88,
+        "drops": 121
+      },
+      {
+        "at_s": 11.88,
+        "drops": 33
+      },
+      {
+        "at_s": 13.88,
+        "drops": 4
+      },
+      {
+        "at_s": 17.88,
+        "drops": 3
+      }
+    ]
+  }
+]

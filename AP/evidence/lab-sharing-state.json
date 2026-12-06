@@ -1,0 +1,8 @@
+{
+    "downstream":  "Ethernet 4",
+    "prefix":  24,
+    "usb_serial":  "S3LAB1C2904BED4F4",
+    "address":  "192.168.137.1",
+    "verified_utc":  "2026-10-24T08:16:16.7567112Z",
+    "upstream":  "Ethernet"
+}

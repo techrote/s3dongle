@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>S3 local speed test</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,sans-serif;background:#101923;color:#eaf1f7}*{box-sizing:border-box}body{max-width:760px;margin:0 auto;padding:32px 20px}small,.muted{color:#a9bdce}h1{font-size:32px;letter-spacing:-1px;margin:12px 0}p{line-height:1.6}.tag{color:#7de3b2;font-size:13px;letter-spacing:2px}section{background:#192735;border:1px solid #314656;border-radius:18px;padding:20px;margin:22px 0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.value{font-size:28px;font-weight:700;display:block;margin:10px 0}button{border:0;border-radius:10px;background:#7de3b2;color:#10251e;padding:14px 18px;font:600 16px system-ui;cursor:pointer;min-height:48px}button.secondary{background:#304657;color:#eaf1f7}button:disabled{opacity:.4;cursor:default}.buttons{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}progress{width:100%;height:12px;accent-color:#7de3b2}#status{min-height:48px}table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;padding:10px 4px;border-bottom:1px solid #314656}a{color:#7de3b2}@media(max-width:450px){.grid{gap:8px}.value{font-size:23px}section{padding:16px}body{padding:24px 16px}}
+</style>
+<div class="tag">ESP32-S3 · LOCAL BENCHMARK</div>
+<h1>Measure the USB + Wi-Fi link.</h1>
+<p class="muted">Stay connected to <strong>S3-Ethernet</strong>. Traffic travels between this phone and the PC. Your Internet connection and external servers are out of the measurement.</p>
+<section>
+<div class="grid"><div><small>Download</small><span class="value" id="down">—</span><small>Mbps · PC → phone</small></div><div><small>Upload</small><span class="value" id="up">—</span><small>Mbps · phone → PC</small></div><div><small>Latency</small><span class="value" id="latency">—</span><small>ms · HTTP median</small></div></div>
+<div class="buttons"><button id="all" onclick="run('all')">Run all tests</button><button class="secondary" id="stop" disabled onclick="stop()">Stop</button></div>
+<div class="buttons"><button class="secondary" id="download" onclick="run('download')">Download only</button><button class="secondary" id="upload" onclick="run('upload')">Upload only</button></div>
+<progress id="progress" max="100" value="0"></progress><p id="status" role="status" aria-live="polite">Ready. A full test takes about 30 seconds.</p>
+</section>
+<p class="muted">Each direction runs for roughly 12 seconds. Upload finishes its current block before stopping. Rates use decimal megabits per second and include request overhead. Latency is an idle HTTP round trip, not ICMP ping. Keep Firefox in the foreground and pause other traffic.</p>
+<section><strong>Results this session</strong><p class="muted">Results are also saved on the PC for comparing firmware versions.</p><table><thead><tr><th>Time</th><th>↓ Mbps</th><th>↑ Mbps</th><th>ms</th></tr></thead><tbody id="history"></tbody></table><p id="save" class="muted"></p></section>
+<script>
+var active=null,cancelled=false,busy=false;
+var statusEl=document.getElementById('status'),progress=document.getElementById('progress');
+function stop(){cancelled=true;if(active)active.abort();statusEl.textContent='Stopping…';}
+function xhr(method,path,body,timeout,onprogress){return new Promise(function(resolve,reject){
+ var x=new XMLHttpRequest();active=x;x.open(method,path+'?t='+Date.now()+Math.random());x.timeout=timeout;x.responseType=path==='/download'?'arraybuffer':'text';
+ if(onprogress)x.onprogress=onprogress;
+ x.onload=function(){active=null;if(x.status===200)resolve(x);else reject(new Error('HTTP '+x.status));};
+ x.onerror=function(){active=null;reject(new Error('Connection lost. Check S3-Ethernet.'));};x.ontimeout=function(){active=null;reject(new Error('Request timed out.'));};x.onabort=function(){active=null;reject(new Error('Stopped'));};x.send(body||null);
+});}
+async function latency(){var samples=[];await xhr('GET','/ping',null,10000);for(var i=0;i<8;i++){if(cancelled)throw new Error('Stopped');var t=performance.now();await xhr('GET','/ping',null,10000);samples.push(performance.now()-t);}samples.sort(function(a,b){return a-b});return (samples[3]+samples[4])/2;}
+function download(){return new Promise(function(resolve,reject){
+ var x=new XMLHttpRequest(),bytes=0,start=performance.now(),done=false;active=x;
+ x.open('GET','/download?t='+Date.now());x.responseType='arraybuffer';x.timeout=20000;
+ var timer=setTimeout(function(){finish(true)},12000);
+ function finish(timed){if(done)return;done=true;clearTimeout(timer);var elapsed=(performance.now()-start)/1000;active=null;if(timed)x.abort();if(cancelled)return reject(new Error('Stopped'));if(!bytes)return reject(new Error('No download data received'));resolve({mbps:bytes*8/elapsed/1e6,bytes:bytes,seconds:elapsed});}
+ x.onprogress=function(e){bytes=e.loaded;progress.value=Math.min(100,(performance.now()-start)/120);statusEl.textContent='Downloading · '+(bytes*8/(performance.now()-start)/1000).toFixed(2)+' Mbps';};
+ x.onload=function(){if(x.status!==200){clearTimeout(timer);done=true;active=null;reject(new Error('HTTP '+x.status));return;}bytes=x.response.byteLength;finish(false);};
+ x.onerror=x.ontimeout=function(){if(!done){done=true;clearTimeout(timer);active=null;reject(new Error('Download connection failed'));}};
+ x.onabort=function(){if(!done){done=true;clearTimeout(timer);active=null;reject(new Error('Stopped'));}};x.send();
+});}
+async function upload(){var bytes=new Uint8Array(2*1024*1024);for(var i=0;i<bytes.length;i+=65536)crypto.getRandomValues(bytes.subarray(i,Math.min(i+65536,bytes.length)));var blob=new Blob([bytes]),total=0,start=performance.now();
+ do{if(cancelled)throw new Error('Stopped');statusEl.textContent='Uploading · '+(total/1048576).toFixed(1)+' MiB received by PC';var response=await xhr('POST','/upload',blob,60000);total+=JSON.parse(response.responseText).bytes;progress.value=Math.min(100,(performance.now()-start)/120);}while(performance.now()-start<12000);
+ var elapsed=(performance.now()-start)/1000;return {mbps:total*8/elapsed/1e6,bytes:total,seconds:elapsed};}
+async function run(mode){if(busy)return;busy=true;cancelled=false;['all','download','upload'].forEach(function(id){document.getElementById(id).disabled=true});document.getElementById('stop').disabled=false;var result={mode:mode};
+ try{statusEl.textContent='Measuring idle latency…';progress.value=0;result.latency_ms=await latency();document.getElementById('latency').textContent=result.latency_ms.toFixed(1);
+ if(mode==='all'||mode==='download'){result.download=await download();document.getElementById('down').textContent=result.download.mbps.toFixed(2);}
+ if(mode==='all'||mode==='upload'){progress.value=0;result.upload=await upload();document.getElementById('up').textContent=result.upload.mbps.toFixed(2);}
+ if(cancelled)throw new Error('Stopped');progress.value=100;statusEl.textContent='Test complete.';var row=document.createElement('tr');[new Date().toLocaleTimeString(),result.download?result.download.mbps.toFixed(2):'—',result.upload?result.upload.mbps.toFixed(2):'—',result.latency_ms.toFixed(1)].forEach(function(v){var td=document.createElement('td');td.textContent=v;row.appendChild(td)});document.getElementById('history').prepend(row);
+ try{await xhr('POST','/result',JSON.stringify(result),10000);document.getElementById('save').textContent='Latest result saved on PC.';}catch(e){document.getElementById('save').textContent='Result shown above; saving to PC failed.';}
+ }catch(e){statusEl.textContent=cancelled?'Test stopped.':e.message;}finally{busy=false;active=null;['all','download','upload'].forEach(function(id){document.getElementById(id).disabled=false});document.getElementById('stop').disabled=true;}}
+</script></html>

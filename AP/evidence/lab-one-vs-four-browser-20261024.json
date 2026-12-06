@@ -1,0 +1,137 @@
+[
+  {
+    "run": "mvm7l5zn",
+    "streams": 4,
+    "duration_s": 180.021,
+    "start": "2026-10-24T09:41:08.544Z",
+    "end": "2026-10-24T09:44:08.565Z",
+    "download_MB": 107.759878,
+    "upload_browser_MB": 33.079424,
+    "upload_confirmed_MB": 26.0,
+    "down_mbps": 4.788769221368619,
+    "up_browser_mbps": 1.4700251192916385,
+    "up_confirmed_mbps": 1.1554207564673011,
+    "pauses": {
+      "down": {
+        "count": 5,
+        "sum_gap_s_approx": 12.9,
+        "median_s": 2.6,
+        "max_s": 2.9
+      },
+      "up": {
+        "count": 28,
+        "sum_gap_s_approx": 123.2,
+        "median_s": 4.05,
+        "max_s": 15.6
+      }
+    },
+    "request_errors": 4,
+    "hidden_samples": 0,
+    "requests": {
+      "down": {
+        "outcomes": {
+          "complete": 53,
+          "cancelled": 4
+        },
+        "median_complete_s": 13.635,
+        "max_complete_s": 17.144
+      },
+      "up": {
+        "outcomes": {
+          "complete": 26,
+          "45-second request timeout": 4,
+          "cancelled": 4
+        },
+        "median_complete_s": 13.4925,
+        "max_complete_s": 36.038
+      }
+    },
+    "minutes": [
+      {
+        "from_s": 0,
+        "to_s": 60.295,
+        "down_mbps": 4.146697006385272,
+        "up_mbps": 2.6860320756281615
+      },
+      {
+        "from_s": 60.295,
+        "to_s": 119.52,
+        "down_mbps": 4.920378218657662,
+        "up_mbps": 0.9787434360489659
+      },
+      {
+        "from_s": 119.52,
+        "to_s": 180.021,
+        "down_mbps": 5.299821953356143,
+        "up_mbps": 0.7390788251433862
+      }
+    ]
+  },
+  {
+    "run": "mvm8j71o",
+    "streams": 1,
+    "duration_s": 180.023,
+    "start": "2026-10-24T10:07:36.275Z",
+    "end": "2026-10-24T10:10:36.297Z",
+    "download_MB": 107.342852,
+    "upload_browser_MB": 28.622144,
+    "upload_confirmed_MB": 28.0,
+    "down_mbps": 4.770183898724052,
+    "up_browser_mbps": 1.2719327641468035,
+    "up_confirmed_mbps": 1.2442854524144138,
+    "pauses": {
+      "down": {
+        "count": 0,
+        "sum_gap_s_approx": 0,
+        "median_s": null,
+        "max_s": 0
+      },
+      "up": {
+        "count": 35,
+        "sum_gap_s_approx": 120.2,
+        "median_s": 3.6,
+        "max_s": 4.8
+      }
+    },
+    "request_errors": 0,
+    "hidden_samples": 0,
+    "requests": {
+      "down": {
+        "outcomes": {
+          "complete": 53,
+          "cancelled": 1
+        },
+        "median_complete_s": 3.3,
+        "max_complete_s": 4.983
+      },
+      "up": {
+        "outcomes": {
+          "complete": 28,
+          "cancelled": 1
+        },
+        "median_complete_s": 6.9905,
+        "max_complete_s": 8.432
+      }
+    },
+    "minutes": [
+      {
+        "from_s": 0,
+        "to_s": 60.302,
+        "down_mbps": 4.5489047792776365,
+        "up_mbps": 1.5919869987728434
+      },
+      {
+        "from_s": 60.302,
+        "to_s": 119.509,
+        "down_mbps": 4.872576283209756,
+        "up_mbps": 1.080953265661155
+      },
+      {
+        "from_s": 119.509,
+        "to_s": 180.023,
+        "down_mbps": 4.890506924017584,
+        "up_mbps": 1.1398544469048486
+      }
+    ]
+  }
+]

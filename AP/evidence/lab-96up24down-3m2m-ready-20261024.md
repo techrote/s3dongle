@@ -1,0 +1,14 @@
+# 96 upload / 24 download, 3 / 2 Mbps trial: installed, load test pending
+
+Requested configuration: 80 MHz CPU, 96 upload frames, 24 download frames, 3000 kbps upload and 2000 kbps download, independently paced Ethernet-frame byte budgets. Wi-Fi protocol/aggregation, core placement and USB slave-mode implementation are unchanged. Only the lab board on guarded ROM COM16 is targeted, MAC 1c:29:04:be:d4:f4, USB serial S3LAB1C2904BED4F4. Credentials and SSID remain unchanged.
+
+Added 24 to supported downstream counts in build.ps1 and main/CMakeLists.txt. Build manifests now record both frame counts as well as rate limits. ESP-IDF 5.5.5 build passed; cache verifies 96 / 24 / 3000 / 2000 and sdkconfig verifies CPU80, dual core. Host USB ownership/retry and pacing regressions passed. Static map verifies upload pool 145920 bytes (96 * 1520), download pool 36480 bytes (24 * 1520), up from 97280 and 24320. Additional static frames total 60800 bytes, plus 320 bytes of queue entries: 61120 bytes total. Relative to the prior sampled low 78900 bytes, a same-demand extrapolation leaves only 17780 bytes. Actual memory demand under different pacing is unvalidated and must be measured; compile success alone does not demonstrate runtime headroom.
+
+Full candidate archive: AP/backups/lab-96up24down-3m2m-20261024. Application SHA256 60A225202568EFFA210F66FD77DFC705C0DCCD09FF6C2DF6A5DB491D51E80226. Build log: AP/evidence/build-lab-96up24down-3m2m-20261024.log. Previous installed 64/16, 3/3 Mbps image retained at AP/backups/lab-paced3m-20261024, hash D8723570A33E21D8BA293B62F9E0B5F06D5A88EA6250A8ECBBC78AF1EAE4C62D. Unlimited rollback remains AP/backups/lab-stock-hardened.
+
+Rebuild: .\AP\tools\build.ps1 -UpstreamBuffers 96 -DownstreamBuffers 24 -UploadLimitKbps 3000 -DownloadLimitKbps 2000
+
+As of preparation, COM17 application mode remains present; COM16 ROM mode requires the user's physical BOOT/RESET action. No flash has been attempted. After flashing: verify unique USB identity, start a separate labelled diagnostics log, confirm cpu_mhz=80, cap_up=96, cap_down=24, up_limit_kbps=3000, down_limit_kbps=2000; verify allocation status and sharing, then compare the fixed traffic-v1 suite. This trial changes buffer counts and download rate together, so any improvement cannot be attributed to a single parameter.
+
+Installation verified: lab MAC 1c:29:04:be:d4:f4 on COM16, all flash hashes verified, application USB serial S3LAB1C2904BED4F4 on COM17. Live settings confirm 80 MHz, cap_up 96, cap_down 24, upload 3000 kbps, download 2000 kbps, USB DMA disabled/slave mode. Separate log firmware-diagnostics-lab-u96-d24-3m2m-20261024-173312.log. Initial unassociated idle free heap 74392 B, largest block 31744 B, allocator failures 0, temperature 47.9 C. Ethernet to Ethernet 4 sharing and gateway 192.168.137.1/24 verified without changing sharing. Load behavior remains unvalidated; phone reconnect pending.
+
